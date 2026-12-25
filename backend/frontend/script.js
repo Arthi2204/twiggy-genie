@@ -1,5 +1,3 @@
-
-
 const API_BASE_URL = "https://twiggy-genie-35v6.onrender.com";
 
 const searchBtn = document.getElementById("searchBtn");
@@ -24,13 +22,29 @@ const restaurantImages = [
     "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600",
     "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600",
     "https://images.unsplash.com/photo-1498837167922-ddd27525c352?w=600",
-    "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=600",
+    "https://images.unsplash.com/photo-1476224203421-9ac39bcb3321?w=600",
     "https://images.unsplash.com/photo-1547592180-85f173990554?w=600",
     "https://images.unsplash.com/photo-1559847844-5315695dadae?w=600",
     "https://images.unsplash.com/photo-1552566626-52f8b828add9?w=600",
     "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600",
     "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600"
 ];
+
+// DISH IMAGES
+const dishImageMap = {
+    "chettinad chicken": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600",
+    "grilled chicken": "https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=600",
+    "idli sambar": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=600",
+    "idli": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=600",
+    "lemon rice": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600",
+    "masala dosa": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=600",
+    "medu vada": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600",
+    "rava upma": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=600",
+    "millet khichdi": "https://images.unsplash.com/photo-1547592180-85f173990554?w=600",
+    "paneer tikka salad": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=600",
+    "quinoa salad": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600",
+    "sprouts chaat": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600"
+};
 
 // CREATE USER TOKEN
 async function createUserToken() {
@@ -82,55 +96,57 @@ async function loadCart() {
 
         cartList.innerHTML = "";
 
-        if (data.items.length === 0) {
+        if (!data.items || data.items.length === 0) {
             cartList.innerHTML = "<p>Your cart is empty.</p>";
         } else {
             data.items.forEach((item) => {
-                cartList.innerHTML += `
-                    <div class="restaurant-card">
-                        <h3>${item.name}</h3>
-                        <p>Price: ₹${item.price}</p>
-                        <p>Quantity: ${item.quantity}</p>
-                        <p>Subtotal: ₹${item.subtotal}</p>
+                const itemCard = document.createElement("div");
+                itemCard.className = "restaurant-card";
 
-                        <button class="remove-cart-btn" data-id="${item.dish_id}">
-                            Remove ❌
-                        </button>
-                    </div>
+                itemCard.innerHTML = `
+                    <h3>${item.name}</h3>
+                    <p>Price: ₹${item.price}</p>
+                    <p>Quantity: ${item.quantity}</p>
+                    <p>Subtotal: ₹${item.subtotal}</p>
+                    <button class="remove-cart-btn">
+                        Remove ❌
+                    </button>
                 `;
-            });
 
-            document.querySelectorAll(".remove-cart-btn").forEach((button) => {
-                button.addEventListener("click", async () => {
-                    const dishId = button.dataset.id;
-
-                    if (!confirm("Remove this item from your cart?")) return;
-
-                    try {
-                        const response = await fetch(
-                            `${API_BASE_URL}/api/cart/remove/${dishId}`,
-                            {
-                                method: "DELETE",
-                                headers: {
-                                    "Authorization": `Bearer ${authToken}`
-                                }
-                            }
-                        );
-
-                        const result = await response.json();
-
-                        if (!response.ok) {
-                            throw new Error(result.detail || "Unable to remove item");
+                itemCard.querySelector(".remove-cart-btn")
+                    .addEventListener("click", async () => {
+                        if (!confirm("Remove this item from your cart?")) {
+                            return;
                         }
 
-                        alert("Item removed successfully!");
-                        await loadCart();
+                        try {
+                            const removeResponse = await fetch(
+                                `${API_BASE_URL}/api/cart/remove/${encodeURIComponent(item.dish_id)}`,
+                                {
+                                    method: "DELETE",
+                                    headers: {
+                                        "Authorization": `Bearer ${authToken}`
+                                    }
+                                }
+                            );
 
-                    } catch (error) {
-                        alert(error.message);
-                        console.error(error);
-                    }
-                });
+                            const result = await removeResponse.json();
+
+                            if (!removeResponse.ok) {
+                                throw new Error(
+                                    result.detail || "Unable to remove item"
+                                );
+                            }
+
+                            alert("Item removed successfully!");
+                            await loadCart();
+
+                        } catch (error) {
+                            alert(error.message);
+                        }
+                    });
+
+                cartList.appendChild(itemCard);
             });
         }
 
@@ -138,6 +154,46 @@ async function loadCart() {
 
     } catch (error) {
         console.error(error);
+    }
+}
+
+// ADD TO CART
+async function addToCart(dishId, button) {
+    try {
+        button.disabled = true;
+        button.textContent = "Adding...";
+
+        const response = await fetch(
+            `${API_BASE_URL}/api/cart/add`,
+            {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json",
+                    "Authorization": `Bearer ${authToken}`
+                },
+                body: JSON.stringify({
+                    dish_id: dishId,
+                    quantity: 1
+                })
+            }
+        );
+
+        const data = await response.json();
+
+        if (!response.ok) {
+            throw new Error(data.detail || "Unable to add item");
+        }
+
+        alert("Item added to cart! 🛒");
+        await loadCart();
+
+    } catch (error) {
+        alert(error.message);
+        console.error(error);
+
+    } finally {
+        button.disabled = false;
+        button.textContent = "Add to Cart 🛒";
     }
 }
 
@@ -188,29 +244,39 @@ async function placeOrder() {
         return;
     }
 
-    const response = await fetch(
-        `${API_BASE_URL}/api/order/place`,
-        {
-            method: "POST",
-            headers: {
-                "Content-Type": "application/json",
-                "Authorization": `Bearer ${authToken}`
-            },
-            body: JSON.stringify({
-                confirmation_id: confirmationId
-            })
-        }
+    const confirmed = confirm(
+        "Are you sure you want to place this order?"
     );
 
-    const data = await response.json();
+    if (!confirmed) return;
 
-    if (!response.ok) {
-        alert(data.detail || "Order placement failed");
-        return;
+    try {
+        const response = await fetch(
+            `${API_BASE_URL}/api/order/place`,
+            {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json",
+                    "Authorization": `Bearer ${authToken}`
+                },
+                body: JSON.stringify({
+                    confirmation_id: confirmationId
+                })
+            }
+        );
+
+        const data = await response.json();
+
+        if (!response.ok) {
+            throw new Error(data.detail || "Order placement failed");
+        }
+
+        alert("Order placed successfully! ❤️");
+        await loadCart();
+
+    } catch (error) {
+        alert(error.message);
     }
-
-    alert("Order placed successfully! ❤️");
-    await loadCart();
 }
 
 document.getElementById("placeOrderBtn")
@@ -261,7 +327,9 @@ async function cancelOrder() {
         return;
     }
 
-    const confirmed = confirm("Are you sure you want to cancel this order?");
+    const confirmed = confirm(
+        "Are you sure you want to cancel this order?"
+    );
 
     if (!confirmed) return;
 
@@ -343,8 +411,8 @@ searchBtn.addEventListener("click", async () => {
             card.className = "restaurant-card";
 
             const imageUrl = restaurant.name === "Tadka Point 84"
-    ? "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600"
-    : restaurantImages[index % restaurantImages.length];
+                ? "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600"
+                : restaurantImages[index % restaurantImages.length];
 
             card.innerHTML = `
                 <img
@@ -374,108 +442,73 @@ searchBtn.addEventListener("click", async () => {
                 menuList.innerHTML = "<p>Loading menu...</p>";
 
                 try {
-                    const response = await fetch(
-                        `${API_BASE_URL}/api/restaurants/${restaurant.id}/menu`
+                    const menuResponse = await fetch(
+                        `${API_BASE_URL}/api/restaurants/${encodeURIComponent(restaurant.id)}/menu`
                     );
 
-                    const data = await response.json();
+                    const menuData = await menuResponse.json();
 
-                    if (!response.ok) {
+                    if (!menuResponse.ok) {
                         throw new Error("Menu loading failed");
                     }
 
                     menuList.innerHTML = "";
 
-                    data.menu.forEach((dish) => {
+                    if (!menuData.menu || menuData.menu.length === 0) {
+                        menuList.innerHTML =
+                            "<p>No dishes available.</p>";
+                        return;
+                    }
 
-                        const dishCard =
-                            document.createElement("div");
+                    // DISPLAY MENU DISHES
+                    menuData.menu.forEach((dish, index) => {
 
+                        const dishCard = document.createElement("div");
                         dishCard.className = "restaurant-card";
 
-                        const dishImage = dish.name.toLowerCase().includes("dosa")
-    ? "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=600"
-    : dish.name.toLowerCase().includes("salad")
-    ? "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=600"
-    : dish.name.toLowerCase().includes("chicken")
-    ? "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600"
-    : "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600";
+                        const dishName = dish.name.toLowerCase();
 
-dishCard.innerHTML = `
-    <img
-        src="${dishImage}"
-        alt="${dish.name}"
-        class="dish-image"
-        onerror="this.style.display='none'"
-    >
+                        let dishImage = Object.entries(dishImageMap).find(
+                            ([key]) => dishName.includes(key)
+                        )?.[1];
 
-    <h3>🍴 ${dish.name}</h3>
-    <p>₹${dish.price}</p>
-    <p>⭐ ${dish.rating}</p>
-    <p>⏱️ ${dish.prep_minutes} minutes</p>
-    <p>${dish.veg_type}</p>
+                        if (!dishImage) {
+                            dishImage = "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600";
+                        }
 
-    <button class="add-cart-btn">
-        Add to Cart 🛒
-    </button>
-`;
+                        dishCard.innerHTML = `
+                            <img
+                                src="${dishImage}"
+                                alt="${dish.name}"
+                                class="dish-image"
+                                onerror="this.style.display='none'"
+                            >
+
+                            <h3>🍴 ${dish.name}</h3>
+                            <p>₹${dish.price}</p>
+                            <p>⭐ ${dish.rating}</p>
+                            <p>⏱️ ${dish.prep_minutes} minutes</p>
+                            <p>${dish.veg_type}</p>
+
+                            <button class="add-cart-btn">
+                                Add to Cart 🛒
+                            </button>
+                        `;
 
                         const addCartBtn =
                             dishCard.querySelector(".add-cart-btn");
 
-                        // ADD TO CART
-                        addCartBtn.addEventListener(
-                            "click",
-                            async (event) => {
-
-                                event.stopPropagation();
-
-                                try {
-                                    const response = await fetch(
-                                        `${API_BASE_URL}/api/cart/add`,
-                                        {
-                                            method: "POST",
-                                            headers: {
-                                                "Content-Type": "application/json",
-                                                "Authorization": `Bearer ${authToken}`
-                                            },
-                                            body: JSON.stringify({
-                                                dish_id: dish.id,
-                                                quantity: 1
-                                            })
-                                        }
-                                    );
-
-                                    const data = await response.json();
-
-                                    if (!response.ok) {
-                                        throw new Error(
-                                            data.detail || "Unable to add item"
-                                        );
-                                    }
-
-                                    alert("Added to cart successfully! 🛒");
-
-                                    await loadCart();
-
-                                } catch (error) {
-                                    alert(error.message);
-                                    console.error(error);
-                                }
-                            }
-                        );
+                        addCartBtn.addEventListener("click", async (event) => {
+                            event.stopPropagation();
+                            await addToCart(dish.id, addCartBtn);
+                        });
 
                         menuList.appendChild(dishCard);
-                    });
 
-                    menuSection.scrollIntoView({
-                        behavior: "smooth"
                     });
 
                 } catch (error) {
-                    menuList.innerHTML =
-                        "<p>Unable to load menu.</p>";
-
+                    menuList.innerHTML = `<p>${error.message}</p>`;
                     console.error(error);
                 }
             };
@@ -485,8 +518,7 @@ dishCard.innerHTML = `
 
     } catch (error) {
         restaurantList.innerHTML =
-            "<p>Unable to connect to Twiggy Genie backend.</p>";
-
+            `<p>${error.message}</p>`;
         console.error(error);
     }
 });
