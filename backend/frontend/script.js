@@ -31,6 +31,7 @@ const restaurantImages = [
 ];
 
 // DISH IMAGES
+// DISH IMAGES
 const dishImageMap = {
     "chettinad chicken": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600",
     "grilled chicken": "https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=600",
@@ -43,7 +44,11 @@ const dishImageMap = {
     "millet khichdi": "https://images.unsplash.com/photo-1547592180-85f173990554?w=600",
     "paneer tikka salad": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=600",
     "quinoa salad": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600",
-    "sprouts chaat": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600"
+    "sprouts chaat": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600",
+    "crab masala": "https://images.unsplash.com/photo-1559737558-2f5a35f4523b?w=600",
+    "fish fry": "https://images.unsplash.com/photo-1510130387422-82bed34b37e9?w=600",
+    "prawn curry": "https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?w=600",
+    "veg thali": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=600"
 };
 
 // CREATE USER TOKEN
@@ -465,8 +470,10 @@ searchBtn.addEventListener("click", async () => {
 
                         const dishCard = document.createElement("div");
                         dishCard.className = "restaurant-card";
-
-                        const dishName = dish.name.toLowerCase();
+                      const dishName = String(dish.name || "")
+    .toLowerCase()
+    .replace(/\s*\([^)]*\)/g, "")
+    .trim();
 
                         let dishImage = Object.entries(dishImageMap).find(
                             ([key]) => dishName.includes(key)
