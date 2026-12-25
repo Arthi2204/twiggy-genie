@@ -342,8 +342,9 @@ searchBtn.addEventListener("click", async () => {
             const card = document.createElement("div");
             card.className = "restaurant-card";
 
-            const imageUrl =
-                restaurantImages[index % restaurantImages.length];
+            const imageUrl = restaurant.name === "Tadka Point 84"
+    ? "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600"
+    : restaurantImages[index % restaurantImages.length];
 
             card.innerHTML = `
                 <img
@@ -393,7 +394,7 @@ searchBtn.addEventListener("click", async () => {
                         dishCard.className = "restaurant-card";
 
                         dishCard.innerHTML = `
-                            <h3>🍴 ${dish.name} - ₹${dish.price}</h3>
+                            <h3>🍴 ${dish.name}</h3>
                             <p>₹${dish.price}</p>
                             <p>⭐ ${dish.rating}</p>
                             <p>⏱️ ${dish.prep_minutes} minutes</p>
