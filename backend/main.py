@@ -123,6 +123,36 @@ def search_restaurants(city: str):
         "menu": [dict(dish) for dish in dishes]
     }
     # Add dish to cart
+    # Get menu for a restaurant
+@app.get("/api/restaurants/{restaurant_id}/menu")
+def get_menu(restaurant_id: str):
+
+    connection = get_connection()
+
+    dishes = connection.execute(
+        """
+        SELECT d.*
+        FROM dishes d
+        WHERE d.restaurant_id = ?
+        AND d.id = (
+            SELECT d2.id
+            FROM dishes d2
+            WHERE d2.restaurant_id = d.restaurant_id
+            AND LOWER(TRIM(d2.name)) = LOWER(TRIM(d.name))
+            ORDER BY d2.rating DESC, d2.price ASC, d2.id ASC
+            LIMIT 1
+        )
+        ORDER BY d.name
+        """,
+        (restaurant_id,)
+    ).fetchall()
+
+    connection.close()
+
+    return {
+        "restaurant_id": restaurant_id,
+        "menu": [dict(dish) for dish in dishes]
+    }
 class CartRequest(BaseModel):
     dish_id: str
     quantity: int = 1
