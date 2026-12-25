@@ -415,10 +415,22 @@ searchBtn.addEventListener("click", async () => {
             const card = document.createElement("div");
             card.className = "restaurant-card";
 
-            const imageUrl = restaurant.name === "Tadka Point 84"
-                ? "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600"
-                : restaurantImages[index % restaurantImages.length];
+            const restaurantImageMap = {
+    "tadka point 84": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600",
+    "tiffin junction": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3321?w=600"
+};
 
+const restaurantName = String(restaurant.name || "")
+    .toLowerCase()
+    .trim();
+
+const matchedRestaurant = Object.keys(restaurantImageMap).find(
+    name => restaurantName.includes(name)
+);
+
+const imageUrl = matchedRestaurant
+    ? restaurantImageMap[matchedRestaurant]
+    : restaurantImages[index % restaurantImages.length];
             card.innerHTML = `
                 <img
                     src="${imageUrl}"
