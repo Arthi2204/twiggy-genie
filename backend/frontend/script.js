@@ -393,16 +393,32 @@ searchBtn.addEventListener("click", async () => {
 
                         dishCard.className = "restaurant-card";
 
-                        dishCard.innerHTML = `
-                            <h3>🍴 ${dish.name}</h3>
-                            <p>₹${dish.price}</p>
-                            <p>⭐ ${dish.rating}</p>
-                            <p>⏱️ ${dish.prep_minutes} minutes</p>
-                            <p>${dish.veg_type}</p>
-                            <button class="add-cart-btn">
-                                Add to Cart 🛒
-                            </button>
-                        `;
+                        const dishImage = dish.name.toLowerCase().includes("dosa")
+    ? "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=600"
+    : dish.name.toLowerCase().includes("salad")
+    ? "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=600"
+    : dish.name.toLowerCase().includes("chicken")
+    ? "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600"
+    : "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600";
+
+dishCard.innerHTML = `
+    <img
+        src="${dishImage}"
+        alt="${dish.name}"
+        class="dish-image"
+        onerror="this.style.display='none'"
+    >
+
+    <h3>🍴 ${dish.name}</h3>
+    <p>₹${dish.price}</p>
+    <p>⭐ ${dish.rating}</p>
+    <p>⏱️ ${dish.prep_minutes} minutes</p>
+    <p>${dish.veg_type}</p>
+
+    <button class="add-cart-btn">
+        Add to Cart 🛒
+    </button>
+`;
 
                         const addCartBtn =
                             dishCard.querySelector(".add-cart-btn");
