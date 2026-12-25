@@ -1,0 +1,196 @@
+\# 🍔 Twiggy Genie – AI Food Ordering Assistant
+
+
+
+Twiggy Genie is an AI-powered food ordering assistant that helps users discover restaurants, explore menus, manage their carts, and place and track food orders.
+
+
+
+\## 🚀 Features
+
+
+
+\- Restaurant search by city
+
+\- Restaurant menu browsing
+
+\- Add items to cart
+
+\- Remove items from cart
+
+\- Order preview and confirmation
+
+\- Order tracking
+
+\- Order cancellation
+
+\- Token-based authentication
+
+\- Responsive frontend interface
+
+
+
+\## 🛠️ Tech Stack
+
+
+
+\*\*Backend\*\*
+
+\- Python
+
+\- FastAPI
+
+\- SQLite
+
+
+
+\*\*Frontend\*\*
+
+\- HTML
+
+\- CSS
+
+\- JavaScript
+
+
+
+\*\*Tools\*\*
+
+\- Git
+
+\- GitHub
+
+\- VS Code
+
+
+
+\## 📁 Project Structure
+
+
+
+```text
+
+twiggy-genie/
+
+│
+
+├── backend/
+
+│   ├── main.py
+
+│   ├── database.py
+
+│   ├── seed\_data.py
+
+│   ├── restaurants.json
+
+│   ├── dishes.json
+
+│   └── frontend/
+
+│       ├── index.html
+
+│       ├── style.css
+
+│       └── script.js
+
+│
+
+├── .gitignore
+
+└── README.md
+
+```
+
+
+
+\## ⚙️ How to Run Locally
+
+
+
+\### 1. Clone the repository
+
+
+
+```bash
+
+git clone https://github.com/Arthi2204/twiggy-genie.git
+
+cd twiggy-genie
+
+```
+
+
+
+\### 2. Install dependencies
+
+
+
+```bash
+
+pip install fastapi uvicorn
+
+```
+
+
+
+\### 3. Start the backend
+
+
+
+```bash
+
+python -m uvicorn backend.main:app --reload
+
+```
+
+
+
+Backend API:
+
+http://127.0.0.1:8000
+
+
+
+API documentation:
+
+http://127.0.0.1:8000/docs
+
+
+
+\### 4. Start the frontend
+
+
+
+```bash
+
+python -m http.server 5501 --directory backend/frontend
+
+```
+
+
+
+Frontend:
+
+http://127.0.0.1:5501/index.html
+
+
+
+\## 🎯 Project Goal
+
+
+
+To create a simple and user-friendly food ordering experience through an AI-powered assistant.
+
+
+
+\## 👩‍💻 Developer
+
+
+
+\*\*Aarthi K\*\*
+
+
+
+GitHub: https://github.com/Arthi2204
+
