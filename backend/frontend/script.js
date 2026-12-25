@@ -393,7 +393,7 @@ searchBtn.addEventListener("click", async () => {
                         dishCard.className = "restaurant-card";
 
                         dishCard.innerHTML = `
-                            <h3>🍴 ${dish.name}</h3>
+                            <h3>🍴 ${dish.name} - ₹${dish.price}</h3>
                             <p>₹${dish.price}</p>
                             <p>⭐ ${dish.rating}</p>
                             <p>⏱️ ${dish.prep_minutes} minutes</p>
