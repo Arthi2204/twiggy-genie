@@ -9,6 +9,7 @@ import secrets
 import json
 
 from database import get_connection, create_tables
+from seed_data import seed_data
 
 app = FastAPI(title="Twiggy Genie")
 app.add_middleware(
@@ -19,8 +20,9 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# Create database tables
+# Create database tables and load seed data
 create_tables()
+seed_data()
 
 
 # User profile structure
