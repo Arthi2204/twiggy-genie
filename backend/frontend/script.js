@@ -417,7 +417,7 @@ searchBtn.addEventListener("click", async () => {
 
             const restaurantImageMap = {
     "tadka point 84": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600",
-    "tiffin junction": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3321?w=600"
+    "tiffin junction": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600"
 };
 
 const restaurantName = String(restaurant.name || "")
