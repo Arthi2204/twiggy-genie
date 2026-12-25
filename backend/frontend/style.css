@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f8f2;
+    color: #26352b;
+}
+
+header {
+    background: #183f32;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+main {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 25px;
+    text-align: center;
+}
+
+main h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+main p {
+    margin-bottom: 25px;
+    color: #68766b;
+}
+
+input {
+    width: 65%;
+    padding: 14px;
+    border: 1px solid #ccd5cc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+button {
+    padding: 14px 20px;
+    background: #287653;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+button:hover {
+    background: #194c37;
+}
+
+#restaurantList {
+    margin-top: 35px;
+}
+.restaurant-card {
+    background: white;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 500px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    transition: 0.3s;
+}
+
+.restaurant-card:hover {
+    transform: translateY(-5px);
+}
+
+.restaurant-card h3 {
+    color: #183f32;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.restaurant-card p {
+    color: #68766b;
+    font-size: 15px;
+}
+/* Order Sections */
+#menuSection,
+#cartSection {
+    background: #ffffff;
+    padding: 25px;
+    margin: 30px auto;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+#menuList,
+#cartList {
+    margin-top: 20px;
+}
+
+#orderPreview,
+#trackResult,
+#cancelResult {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    background: #f0f6f1;
+}
+
+button {
+    margin: 8px 4px;
+}
+
+@media (max-width: 600px) {
+    main {
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    input {
+        width: 100%;
+        margin-bottom: 12px;
+    }
+
+    button {
+        width: 100%;
+        margin: 6px 0;
+    }
+}
+#cartSection button {
+    display: block;
+    width: 180px;
+    margin: 12px auto;
+    padding: 14px;
+    font-size: 15px;
+}
+#orderPreview:empty,
+#trackResult:empty,
+#cancelResult:empty {
+    display: none;
+}
+/* Restaurant Images */
+.restaurant-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    display: block;
+}

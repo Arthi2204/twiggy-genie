@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twiggy Genie | Food Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🍃 Twiggy Genie</h1>
+        <p>Your AI Food Assistant</p>
+    </header>
+
+    <main>
+        <h2>Welcome to Twiggy Genie!</h2>
+        <p>Discover delicious food and restaurants.</p>
+
+        <input type="text" id="cityInput" placeholder="Enter your city">
+
+        <button id="searchBtn">Find Restaurants</button>
+
+        <section id="restaurantList">
+            <!-- Restaurants will appear here -->
+        </section>
+        <section id="menuSection" style="display: none;">
+            <h2>🍽️ Restaurant Menu</h2>
+            <div id="menuList"></div>
+        </section>
+        <section id="cartSection">
+            <h2>🛒 My Cart</h2>
+            <div id="cartList"></div>
+            <h3 id="cartTotal">Total: ₹0</h3>
+            <button id="previewOrderBtn">Preview Order</button>
+            <div id="orderPreview"></div>
+            <button id="placeOrderBtn">Place Order 📦</button>
+            <button id="trackOrderBtn">Track Order 📦</button>
+            <div id="trackResult"></div>
+            <button id="cancelOrderBtn">Cancel Order</button>
+            <div id="cancelResult"></div>
+
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
