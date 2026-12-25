@@ -104,8 +104,7 @@ def search_restaurants(city: str):
         "restaurants": [dict(r) for r in restaurants]
     }
     # Get menu for a restaurant
-@app.get("/api/restaurants/{restaurant_id}/menu")
-def get_menu(restaurant_id: str):
+
 
     connection = get_connection()
 
