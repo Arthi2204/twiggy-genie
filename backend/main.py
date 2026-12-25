@@ -8,7 +8,7 @@ from typing import Literal
 import secrets
 import json
 
-from .database import get_connection, create_tables
+from database import get_connection, create_tables
 
 app = FastAPI(title="Twiggy Genie")
 app.add_middleware(
