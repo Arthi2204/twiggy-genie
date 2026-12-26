@@ -34,8 +34,27 @@ The project follows a frontend-backend architecture.
 
 - <img width="824" height="964" alt="image" src="https://github.com/user-attachments/assets/08278f3e-cdc7-4b1c-bfe4-a1118a10792b" />
 
+## 4. Data Model
 
-## 4. Main Features
+The application uses SQLite to manage food ordering data.
+
+### Main Entities
+
+- Users: Stores user authentication tokens.
+- Restaurants: Stores restaurant information.
+- Dishes: Stores menu items and prices.
+- Cart Items: Stores selected dishes and quantities for each user.
+- Order Confirmations: Stores order confirmation IDs, total prices, and order statuses.
+
+### Entity Relationships
+
+- A user can have multiple cart items.
+- Each cart item refers to a dish.
+- A restaurant provides multiple dishes.
+- A user can create multiple order confirmations.
+- Each order confirmation has a status such as pending, confirmed, or cancelled.
+
+## 5. Main Features
 
 1. Restaurant Search
 2. Restaurant Menu Display
@@ -50,13 +69,13 @@ The project follows a frontend-backend architecture.
 11. Order Cancellation
 12. User Reviews and Feedback
 
-## 5. Order Workflow
+## 6. Order Workflow
 
 User → Frontend → FastAPI Backend → SQLite Database
 
 The backend processes restaurant searches, menu requests, cart updates, and order operations.
 
-## 6. Design Trade-offs
+## 7. Design Trade-offs
 
 - SQLite is used for lightweight database management.
 - FastAPI provides API development and request handling.
@@ -64,7 +83,7 @@ The backend processes restaurant searches, menu requests, cart updates, and orde
 - Demo data is used for menu items and promotional offers.
 - Real payment processing is not implemented.
 
-## 7. Limitations
+## 8. Limitations
 
 - Restaurant and menu information is based on the available dataset.
 - Some offers use demonstration data.
