@@ -88,6 +88,33 @@ Frontend: http://127.0.0.1:5501/index.html
 
 `backend/mcp_server.py` provides tools to search restaurants, view menus, manage the cart, and preview, place, track and cancel orders.
 
+## 🔐 Environment Configuration
+
+An example environment file is provided as `.env.example`.
+
+Copy the example file and configure the required environment variables before running the project.
+
+Never commit real API keys, passwords, or secret values.
+
+## 🧪 Test Access
+
+- No fixed username or password is required.
+- The application generates an authentication token for testing.
+- Restaurant search and food ordering features can be tested using the live demo.
+
+## ✅ Feature Status
+
+| Feature | Status |
+|---|---|
+| Restaurant Search | Working |
+| Menu Browsing | Working |
+| Cart Management | Working |
+| Order Preview | Working |
+| Order Placement | Working |
+| Order Tracking | Working |
+| Order Cancellation | Working |
+| MCP Integration | Implemented; runtime testing pending |
+
 ## ⚠️ Current Limitations
 
 Some menu items and offers are frontend demo data. Orders for these are stored only in the browser.
