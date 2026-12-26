@@ -96,6 +96,18 @@ Some menu items and offers are frontend demo data. Orders for these are stored o
 
 To create a simple and user-friendly food ordering experience through an AI-powered assistant.
 
+## 🧪 Testing
+
+- Restaurant search tested.
+- Menu display tested.
+- Cart add and remove tested.
+- Order preview and placement tested.
+- Order tracking and cancellation tested.
+
+## 🤖 AI Usage Log
+
+AI tools were used for debugging, code suggestions, documentation improvements, and development guidance. All project components were reviewed and tested by the developer.
+
 ## 👩‍💻 Developer
 
 **Aarthi K**
