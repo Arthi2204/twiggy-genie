@@ -1,0 +1,2683 @@
+TOTAL DISHES: 3600
+DUPLICATE GROUPS: 581
+
+DUPLICATE PREVIEW:
+
+Restaurant: R001 | Base dish: masala dosa ()
+  D0008 - Masala Dosa (Regular)
+  D0018 - Masala Dosa (Combo)
+  D0019 - Masala Dosa (Special)
+
+Restaurant: R001 | Base dish: lemon rice ()
+  D0010 - Lemon Rice (Regular)
+  D0015 - Lemon Rice (Special)
+  D0023 - Lemon Rice (Combo)
+
+Restaurant: R001 | Base dish: idli sambar ()
+  D0011 - Idli Sambar (Combo)
+  D0013 - Idli Sambar (Regular)
+
+Restaurant: R001 | Base dish: mysore masala dosa ()
+  D0012 - Mysore Masala Dosa (Special)
+  D0025 - Mysore Masala Dosa (Large)
+
+Restaurant: R001 | Base dish: medu vada ()
+  D0017 - Medu Vada (Regular)
+  D0021 - Medu Vada (Large)
+
+Restaurant: R002 | Base dish: masala dosa ()
+  D0035 - Masala Dosa (Special)
+  D0038 - Masala Dosa (Regular)
+  D0040 - Masala Dosa (Combo)
+
+Restaurant: R002 | Base dish: idli sambar ()
+  D0036 - Idli Sambar (Special)
+  D0043 - Idli Sambar (Large)
+
+Restaurant: R002 | Base dish: mysore masala dosa ()
+  D0037 - Mysore Masala Dosa (Special)
+  D0048 - Mysore Masala Dosa (Regular)
+
+Restaurant: R002 | Base dish: medu vada ()
+  D0044 - Medu Vada (Large)
+  D0050 - Medu Vada (Combo)
+
+Restaurant: R003 | Base dish: veg hakka noodles ()
+  D0057 - Veg Hakka Noodles (Combo)
+  D0058 - Veg Hakka Noodles (Large)
+
+Restaurant: R003 | Base dish: egg fried rice ()
+  D0059 - Egg Fried Rice (Special)
+  D0065 - Egg Fried Rice (Large)
+  D0066 - Egg Fried Rice (Combo)
+
+Restaurant: R003 | Base dish: veg manchurian ()
+  D0060 - Veg Manchurian (Regular)
+  D0067 - Veg Manchurian (Special)
+  D0075 - Veg Manchurian (Combo)
+
+Restaurant: R003 | Base dish: kung pao chicken ()
+  D0061 - Kung Pao Chicken (Combo)
+  D0064 - Kung Pao Chicken (Large)
+  D0069 - Kung Pao Chicken (Special)
+
+Restaurant: R003 | Base dish: schezwan fried rice ()
+  D0062 - Schezwan Fried Rice (Regular)
+  D0063 - Schezwan Fried Rice (Combo)
+
+Restaurant: R003 | Base dish: chilli paneer ()
+  D0068 - Chilli Paneer (Combo)
+  D0072 - Chilli Paneer (Regular)
+
+Restaurant: R004 | Base dish: egg biryani ()
+  D0081 - Egg Biryani (Regular)
+  D0095 - Egg Biryani (Special)
+  D0098 - Egg Biryani (Combo)
+
+Restaurant: R004 | Base dish: mutton biryani ()
+  D0082 - Mutton Biryani (Large)
+  D0086 - Mutton Biryani (Combo)
+  D0094 - Mutton Biryani (Special)
+
+Restaurant: R004 | Base dish: hyderabadi chicken biryani ()
+  D0083 - Hyderabadi Chicken Biryani (Combo)
+  D0089 - Hyderabadi Chicken Biryani (Large)
+
+Restaurant: R004 | Base dish: veg dum biryani ()
+  D0084 - Veg Dum Biryani (Special)
+  D0085 - Veg Dum Biryani (Large)
+  D0093 - Veg Dum Biryani (Regular)
+
+Restaurant: R004 | Base dish: paneer biryani ()
+  D0087 - Paneer Biryani (Special)
+  D0088 - Paneer Biryani (Combo)
+  D0096 - Paneer Biryani (Large)
+
+Restaurant: R005 | Base dish: dabeli ()
+  D0107 - Dabeli (Large)
+  D0108 - Dabeli (Special)
+
+Restaurant: R005 | Base dish: vada pav ()
+  D0109 - Vada Pav (Regular)
+  D0121 - Vada Pav (Special)
+
+Restaurant: R005 | Base dish: bhel puri ()
+  D0110 - Bhel Puri (Combo)
+  D0113 - Bhel Puri (Large)
+
+Restaurant: R005 | Base dish: pani puri ()
+  D0111 - Pani Puri (Large)
+  D0119 - Pani Puri (Regular)
+
+Restaurant: R005 | Base dish: pav bhaji ()
+  D0112 - Pav Bhaji (Combo)
+  D0124 - Pav Bhaji (Regular)
+
+Restaurant: R006 | Base dish: millet khichdi ()
+  D0131 - Millet Khichdi (Special)
+  D0136 - Millet Khichdi (Regular)
+
+Restaurant: R006 | Base dish: sprouts chaat ()
+  D0132 - Sprouts Chaat (Combo)
+  D0133 - Sprouts Chaat (Special)
+  D0146 - Sprouts Chaat (Large)
+
+Restaurant: R006 | Base dish: paneer tikka salad ()
+  D0134 - Paneer Tikka Salad (Large)
+  D0140 - Paneer Tikka Salad (Regular)
+  D0147 - Paneer Tikka Salad (Special)
+
+Restaurant: R006 | Base dish: grilled chicken bowl ()
+  D0135 - Grilled Chicken Bowl (Combo)
+  D0138 - Grilled Chicken Bowl (Regular)
+  D0141 - Grilled Chicken Bowl (Special)
+  D0142 - Grilled Chicken Bowl (Large)
+
+Restaurant: R006 | Base dish: quinoa salad ()
+  D0137 - Quinoa Salad (Regular)
+  D0143 - Quinoa Salad (Combo)
+  D0145 - Quinoa Salad (Large)
+
+Restaurant: R007 | Base dish: peanut chikki ()
+  D0156 - Peanut Chikki (Regular)
+  D0164 - Peanut Chikki (Large)
+  D0168 - Peanut Chikki (Combo)
+
+Restaurant: R007 | Base dish: gulab jamun ()
+  D0157 - Gulab Jamun (Regular)
+  D0162 - Gulab Jamun (Large)
+
+Restaurant: R007 | Base dish: rasmalai ()
+  D0158 - Rasmalai (Combo)
+  D0160 - Rasmalai (Large)
+  D0171 - Rasmalai (Regular)
+
+Restaurant: R007 | Base dish: chocolate brownie ()
+  D0159 - Chocolate Brownie (Regular)
+  D0161 - Chocolate Brownie (Combo)
+  D0165 - Chocolate Brownie (Special)
+
+Restaurant: R007 | Base dish: fruit custard ()
+  D0163 - Fruit Custard (Regular)
+  D0175 - Fruit Custard (Special)
+
+Restaurant: R008 | Base dish: pav bhaji ()
+  D0182 - Pav Bhaji (Special)
+  D0187 - Pav Bhaji (Regular)
+  D0190 - Pav Bhaji (Large)
+  D0191 - Pav Bhaji (Combo)
+
+Restaurant: R008 | Base dish: vada pav ()
+  D0183 - Vada Pav (Special)
+  D0195 - Vada Pav (Regular)
+  D0198 - Vada Pav (Large)
+
+Restaurant: R008 | Base dish: chicken kathi roll ()
+  D0184 - Chicken Kathi Roll (Large)
+  D0189 - Chicken Kathi Roll (Combo)
+  D0192 - Chicken Kathi Roll (Regular)
+
+Restaurant: R008 | Base dish: dabeli ()
+  D0185 - Dabeli (Large)
+  D0197 - Dabeli (Regular)
+
+Restaurant: R008 | Base dish: pani puri ()
+  D0186 - Pani Puri (Large)
+  D0196 - Pani Puri (Combo)
+  D0199 - Pani Puri (Regular)
+
+Restaurant: R008 | Base dish: bhel puri ()
+  D0188 - Bhel Puri (Combo)
+  D0193 - Bhel Puri (Special)
+
+Restaurant: R009 | Base dish: butter chicken ()
+  D0209 - Butter Chicken (Special)
+  D0214 - Butter Chicken (Combo)
+  D0217 - Butter Chicken (Regular)
+
+Restaurant: R009 | Base dish: paneer butter masala ()
+  D0210 - Paneer Butter Masala (Combo)
+  D0222 - Paneer Butter Masala (Special)
+
+Restaurant: R009 | Base dish: aloo paratha ()
+  D0211 - Aloo Paratha (Regular)
+  D0221 - Aloo Paratha (Large)
+
+Restaurant: R009 | Base dish: dal makhani ()
+  D0213 - Dal Makhani (Special)
+  D0223 - Dal Makhani (Regular)
+
+Restaurant: R009 | Base dish: kadai paneer ()
+  D0215 - Kadai Paneer (Combo)
+  D0218 - Kadai Paneer (Regular)
+
+Restaurant: R009 | Base dish: chole bhature ()
+  D0219 - Chole Bhature (Regular)
+  D0220 - Chole Bhature (Combo)
+
+Restaurant: R010 | Base dish: lemon rice ()
+  D0233 - Lemon Rice (Combo)
+  D0245 - Lemon Rice (Large)
+
+Restaurant: R010 | Base dish: medu vada ()
+  D0235 - Medu Vada (Combo)
+  D0246 - Medu Vada (Regular)
+
+Restaurant: R010 | Base dish: mysore masala dosa ()
+  D0236 - Mysore Masala Dosa (Combo)
+  D0240 - Mysore Masala Dosa (Regular)
+  D0249 - Mysore Masala Dosa (Special)
+
+Restaurant: R010 | Base dish: masala dosa ()
+  D0237 - Masala Dosa (Special)
+  D0239 - Masala Dosa (Large)
+  D0250 - Masala Dosa (Regular)
+
+Restaurant: R010 | Base dish: idli sambar ()
+  D0238 - Idli Sambar (Combo)
+  D0244 - Idli Sambar (Special)
+
+Restaurant: R011 | Base dish: veg manchurian ()
+  D0257 - Veg Manchurian (Combo)
+  D0275 - Veg Manchurian (Regular)
+
+Restaurant: R011 | Base dish: kung pao chicken ()
+  D0258 - Kung Pao Chicken (Large)
+  D0264 - Kung Pao Chicken (Regular)
+  D0266 - Kung Pao Chicken (Special)
+  D0271 - Kung Pao Chicken (Combo)
+
+Restaurant: R011 | Base dish: schezwan fried rice ()
+  D0261 - Schezwan Fried Rice (Combo)
+  D0269 - Schezwan Fried Rice (Large)
+
+Restaurant: R011 | Base dish: veg hakka noodles ()
+  D0262 - Veg Hakka Noodles (Large)
+  D0263 - Veg Hakka Noodles (Regular)
+  D0267 - Veg Hakka Noodles (Combo)
+
+Restaurant: R011 | Base dish: egg fried rice ()
+  D0268 - Egg Fried Rice (Large)
+  D0272 - Egg Fried Rice (Regular)
+  D0274 - Egg Fried Rice (Combo)
+
+Restaurant: R012 | Base dish: hyderabadi chicken biryani ()
+  D0281 - Hyderabadi Chicken Biryani (Regular)
+  D0294 - Hyderabadi Chicken Biryani (Combo)
+  D0297 - Hyderabadi Chicken Biryani (Large)
+
+Restaurant: R012 | Base dish: paneer biryani ()
+  D0282 - Paneer Biryani (Regular)
+  D0288 - Paneer Biryani (Large)
+  D0293 - Paneer Biryani (Combo)
+
+Restaurant: R012 | Base dish: veg dum biryani ()
+  D0284 - Veg Dum Biryani (Large)
+  D0299 - Veg Dum Biryani (Regular)
+
+Restaurant: R012 | Base dish: mutton biryani ()
+  D0285 - Mutton Biryani (Special)
+  D0286 - Mutton Biryani (Large)
+  D0290 - Mutton Biryani (Regular)
+
+Restaurant: R012 | Base dish: egg biryani ()
+  D0287 - Egg Biryani (Special)
+  D0291 - Egg Biryani (Large)
+
+Restaurant: R013 | Base dish: dabeli ()
+  D0308 - Dabeli (Combo)
+  D0325 - Dabeli (Large)
+
+Restaurant: R013 | Base dish: chicken kathi roll ()
+  D0309 - Chicken Kathi Roll (Large)
+  D0320 - Chicken Kathi Roll (Regular)
+
+Restaurant: R013 | Base dish: pav bhaji ()
+  D0310 - Pav Bhaji (Special)
+  D0319 - Pav Bhaji (Large)
+  D0321 - Pav Bhaji (Regular)
+
+Restaurant: R013 | Base dish: bhel puri ()
+  D0313 - Bhel Puri (Combo)
+  D0316 - Bhel Puri (Large)
+  D0322 - Bhel Puri (Regular)
+
+Restaurant: R013 | Base dish: pani puri ()
+  D0317 - Pani Puri (Combo)
+  D0318 - Pani Puri (Special)
+
+Restaurant: R014 | Base dish: sprouts chaat ()
+  D0331 - Sprouts Chaat (Special)
+  D0341 - Sprouts Chaat (Combo)
+
+Restaurant: R014 | Base dish: quinoa salad ()
+  D0333 - Quinoa Salad (Regular)
+  D0344 - Quinoa Salad (Combo)
+
+Restaurant: R014 | Base dish: paneer tikka salad ()
+  D0336 - Paneer Tikka Salad (Large)
+  D0340 - Paneer Tikka Salad (Combo)
+
+Restaurant: R014 | Base dish: millet khichdi ()
+  D0345 - Millet Khichdi (Regular)
+  D0346 - Millet Khichdi (Large)
+  D0347 - Millet Khichdi (Special)
+
+Restaurant: R015 | Base dish: fish fry ()
+  D0355 - Fish Fry (Large)
+  D0361 - Fish Fry (Combo)
+  D0368 - Fish Fry (Special)
+  D0370 - Fish Fry (Regular)
+
+Restaurant: R015 | Base dish: veg thali (coastal) ()
+  D0356 - Veg Thali (Coastal) (Special)
+  D0362 - Veg Thali (Coastal) (Large)
+  D0367 - Veg Thali (Coastal) (Regular)
+
+Restaurant: R015 | Base dish: prawn curry ()
+  D0357 - Prawn Curry (Regular)
+  D0360 - Prawn Curry (Large)
+  D0365 - Prawn Curry (Special)
+
+Restaurant: R015 | Base dish: crab masala ()
+  D0358 - Crab Masala (Regular)
+  D0359 - Crab Masala (Special)
+  D0369 - Crab Masala (Combo)
+  D0374 - Crab Masala (Large)
+
+Restaurant: R016 | Base dish: veg thali (coastal) ()
+  D0380 - Veg Thali (Coastal) (Large)
+  D0383 - Veg Thali (Coastal) (Combo)
+  D0385 - Veg Thali (Coastal) (Regular)
+
+Restaurant: R016 | Base dish: prawn curry ()
+  D0381 - Prawn Curry (Special)
+  D0390 - Prawn Curry (Regular)
+  D0397 - Prawn Curry (Combo)
+
+Restaurant: R016 | Base dish: crab masala ()
+  D0382 - Crab Masala (Special)
+  D0384 - Crab Masala (Combo)
+  D0398 - Crab Masala (Large)
+
+Restaurant: R016 | Base dish: fish fry ()
+  D0386 - Fish Fry (Special)
+  D0387 - Fish Fry (Combo)
+  D0395 - Fish Fry (Large)
+
+Restaurant: R017 | Base dish: butter chicken ()
+  D0409 - Butter Chicken (Special)
+  D0418 - Butter Chicken (Regular)
+  D0420 - Butter Chicken (Combo)
+
+Restaurant: R017 | Base dish: chole bhature ()
+  D0410 - Chole Bhature (Combo)
+  D0411 - Chole Bhature (Special)
+
+Restaurant: R017 | Base dish: rogan josh ()
+  D0413 - Rogan Josh (Regular)
+  D0414 - Rogan Josh (Large)
+
+Restaurant: R017 | Base dish: paneer butter masala ()
+  D0417 - Paneer Butter Masala (Combo)
+  D0425 - Paneer Butter Masala (Large)
+
+Restaurant: R018 | Base dish: medu vada ()
+  D0434 - Medu Vada (Special)
+  D0439 - Medu Vada (Regular)
+  D0444 - Medu Vada (Combo)
+
+Restaurant: R018 | Base dish: idli sambar ()
+  D0436 - Idli Sambar (Regular)
+  D0442 - Idli Sambar (Large)
+
+Restaurant: R018 | Base dish: lemon rice ()
+  D0440 - Lemon Rice (Regular)
+  D0443 - Lemon Rice (Large)
+
+Restaurant: R019 | Base dish: veg manchurian ()
+  D0457 - Veg Manchurian (Large)
+  D0460 - Veg Manchurian (Special)
+  D0463 - Veg Manchurian (Regular)
+
+Restaurant: R019 | Base dish: chilli paneer ()
+  D0458 - Chilli Paneer (Large)
+  D0462 - Chilli Paneer (Regular)
+  D0466 - Chilli Paneer (Combo)
+  D0474 - Chilli Paneer (Special)
+
+Restaurant: R019 | Base dish: egg fried rice ()
+  D0464 - Egg Fried Rice (Large)
+  D0470 - Egg Fried Rice (Special)
+  D0471 - Egg Fried Rice (Regular)
+
+Restaurant: R019 | Base dish: veg hakka noodles ()
+  D0465 - Veg Hakka Noodles (Combo)
+  D0472 - Veg Hakka Noodles (Regular)
+
+Restaurant: R019 | Base dish: kung pao chicken ()
+  D0467 - Kung Pao Chicken (Large)
+  D0468 - Kung Pao Chicken (Regular)
+  D0473 - Kung Pao Chicken (Special)
+
+Restaurant: R020 | Base dish: veg dum biryani ()
+  D0481 - Veg Dum Biryani (Regular)
+  D0482 - Veg Dum Biryani (Large)
+  D0489 - Veg Dum Biryani (Special)
+
+Restaurant: R020 | Base dish: egg biryani ()
+  D0483 - Egg Biryani (Combo)
+  D0488 - Egg Biryani (Large)
+
+Restaurant: R020 | Base dish: hyderabadi chicken biryani ()
+  D0484 - Hyderabadi Chicken Biryani (Special)
+  D0495 - Hyderabadi Chicken Biryani (Large)
+  D0498 - Hyderabadi Chicken Biryani (Combo)
+  D0499 - Hyderabadi Chicken Biryani (Regular)
+
+Restaurant: R020 | Base dish: mutton biryani ()
+  D0485 - Mutton Biryani (Combo)
+  D0490 - Mutton Biryani (Large)
+  D0492 - Mutton Biryani (Special)
+  D0496 - Mutton Biryani (Regular)
+
+Restaurant: R020 | Base dish: paneer biryani ()
+  D0486 - Paneer Biryani (Regular)
+  D0487 - Paneer Biryani (Combo)
+  D0493 - Paneer Biryani (Special)
+
+Restaurant: R021 | Base dish: dabeli ()
+  D0507 - Dabeli (Large)
+  D0512 - Dabeli (Combo)
+  D0517 - Dabeli (Regular)
+
+Restaurant: R021 | Base dish: bhel puri ()
+  D0508 - Bhel Puri (Regular)
+  D0521 - Bhel Puri (Special)
+
+Restaurant: R021 | Base dish: vada pav ()
+  D0509 - Vada Pav (Special)
+  D0515 - Vada Pav (Large)
+
+Restaurant: R021 | Base dish: pav bhaji ()
+  D0510 - Pav Bhaji (Large)
+  D0514 - Pav Bhaji (Special)
+  D0522 - Pav Bhaji (Regular)
+
+Restaurant: R021 | Base dish: chicken kathi roll ()
+  D0511 - Chicken Kathi Roll (Large)
+  D0516 - Chicken Kathi Roll (Special)
+  D0519 - Chicken Kathi Roll (Regular)
+
+Restaurant: R021 | Base dish: pani puri ()
+  D0513 - Pani Puri (Combo)
+  D0523 - Pani Puri (Regular)
+
+Restaurant: R022 | Base dish: fish fry ()
+  D0530 - Fish Fry (Large)
+  D0539 - Fish Fry (Combo)
+  D0543 - Fish Fry (Special)
+  D0546 - Fish Fry (Regular)
+
+Restaurant: R022 | Base dish: crab masala ()
+  D0531 - Crab Masala (Special)
+  D0540 - Crab Masala (Combo)
+
+Restaurant: R022 | Base dish: prawn curry ()
+  D0532 - Prawn Curry (Special)
+  D0533 - Prawn Curry (Combo)
+  D0536 - Prawn Curry (Large)
+  D0549 - Prawn Curry (Regular)
+
+Restaurant: R022 | Base dish: veg thali (coastal) ()
+  D0534 - Veg Thali (Coastal) (Regular)
+  D0538 - Veg Thali (Coastal) (Combo)
+  D0544 - Veg Thali (Coastal) (Large)
+
+Restaurant: R023 | Base dish: chocolate brownie ()
+  D0556 - Chocolate Brownie (Large)
+  D0560 - Chocolate Brownie (Special)
+
+Restaurant: R023 | Base dish: gulab jamun ()
+  D0557 - Gulab Jamun (Regular)
+  D0568 - Gulab Jamun (Combo)
+
+Restaurant: R023 | Base dish: peanut chikki ()
+  D0558 - Peanut Chikki (Large)
+  D0566 - Peanut Chikki (Regular)
+
+Restaurant: R023 | Base dish: fruit custard ()
+  D0559 - Fruit Custard (Regular)
+  D0562 - Fruit Custard (Special)
+
+Restaurant: R023 | Base dish: rasmalai ()
+  D0572 - Rasmalai (Regular)
+  D0573 - Rasmalai (Large)
+  D0575 - Rasmalai (Special)
+
+Restaurant: R024 | Base dish: veg thali (coastal) ()
+  D0580 - Veg Thali (Coastal) (Combo)
+  D0585 - Veg Thali (Coastal) (Regular)
+  D0589 - Veg Thali (Coastal) (Special)
+
+Restaurant: R024 | Base dish: prawn curry ()
+  D0581 - Prawn Curry (Combo)
+  D0583 - Prawn Curry (Special)
+  D0586 - Prawn Curry (Regular)
+  D0599 - Prawn Curry (Large)
+
+Restaurant: R024 | Base dish: fish fry ()
+  D0582 - Fish Fry (Combo)
+  D0584 - Fish Fry (Large)
+  D0587 - Fish Fry (Regular)
+
+Restaurant: R024 | Base dish: crab masala ()
+  D0588 - Crab Masala (Combo)
+  D0592 - Crab Masala (Special)
+
+Restaurant: R025 | Base dish: rogan josh ()
+  D0610 - Rogan Josh (Combo)
+  D0612 - Rogan Josh (Special)
+
+Restaurant: R025 | Base dish: kadai paneer ()
+  D0611 - Kadai Paneer (Special)
+  D0618 - Kadai Paneer (Regular)
+
+Restaurant: R025 | Base dish: butter chicken ()
+  D0615 - Butter Chicken (Large)
+  D0625 - Butter Chicken (Combo)
+
+Restaurant: R025 | Base dish: chole bhature ()
+  D0617 - Chole Bhature (Special)
+  D0623 - Chole Bhature (Regular)
+
+Restaurant: R025 | Base dish: paneer butter masala ()
+  D0620 - Paneer Butter Masala (Special)
+  D0621 - Paneer Butter Masala (Regular)
+
+Restaurant: R026 | Base dish: masala dosa ()
+  D0633 - Masala Dosa (Combo)
+  D0638 - Masala Dosa (Large)
+
+Restaurant: R026 | Base dish: lemon rice ()
+  D0634 - Lemon Rice (Special)
+  D0640 - Lemon Rice (Regular)
+
+Restaurant: R026 | Base dish: chettinad chicken ()
+  D0636 - Chettinad Chicken (Special)
+  D0643 - Chettinad Chicken (Combo)
+
+Restaurant: R026 | Base dish: idli sambar ()
+  D0637 - Idli Sambar (Combo)
+  D0647 - Idli Sambar (Regular)
+
+Restaurant: R026 | Base dish: mysore masala dosa ()
+  D0639 - Mysore Masala Dosa (Regular)
+  D0649 - Mysore Masala Dosa (Combo)
+
+Restaurant: R026 | Base dish: medu vada ()
+  D0642 - Medu Vada (Special)
+  D0648 - Medu Vada (Large)
+
+Restaurant: R027 | Base dish: veg manchurian ()
+  D0657 - Veg Manchurian (Regular)
+  D0662 - Veg Manchurian (Combo)
+  D0670 - Veg Manchurian (Large)
+
+Restaurant: R027 | Base dish: veg hakka noodles ()
+  D0658 - Veg Hakka Noodles (Regular)
+  D0660 - Veg Hakka Noodles (Large)
+
+Restaurant: R027 | Base dish: kung pao chicken ()
+  D0659 - Kung Pao Chicken (Special)
+  D0665 - Kung Pao Chicken (Combo)
+  D0666 - Kung Pao Chicken (Large)
+
+Restaurant: R027 | Base dish: schezwan fried rice ()
+  D0661 - Schezwan Fried Rice (Combo)
+  D0668 - Schezwan Fried Rice (Regular)
+
+Restaurant: R027 | Base dish: egg fried rice ()
+  D0663 - Egg Fried Rice (Combo)
+  D0667 - Egg Fried Rice (Large)
+  D0671 - Egg Fried Rice (Regular)
+
+Restaurant: R027 | Base dish: chilli paneer ()
+  D0664 - Chilli Paneer (Large)
+  D0673 - Chilli Paneer (Combo)
+  D0674 - Chilli Paneer (Special)
+
+Restaurant: R028 | Base dish: veg dum biryani ()
+  D0681 - Veg Dum Biryani (Special)
+  D0684 - Veg Dum Biryani (Regular)
+
+Restaurant: R028 | Base dish: paneer biryani ()
+  D0682 - Paneer Biryani (Combo)
+  D0688 - Paneer Biryani (Regular)
+
+Restaurant: R028 | Base dish: egg biryani ()
+  D0683 - Egg Biryani (Large)
+  D0693 - Egg Biryani (Combo)
+  D0698 - Egg Biryani (Regular)
+
+Restaurant: R028 | Base dish: hyderabadi chicken biryani ()
+  D0686 - Hyderabadi Chicken Biryani (Large)
+  D0694 - Hyderabadi Chicken Biryani (Combo)
+
+Restaurant: R028 | Base dish: mutton biryani ()
+  D0687 - Mutton Biryani (Regular)
+  D0696 - Mutton Biryani (Combo)
+
+Restaurant: R029 | Base dish: medu vada ()
+  D0708 - Medu Vada (Large)
+  D0720 - Medu Vada (Combo)
+
+Restaurant: R029 | Base dish: idli sambar ()
+  D0711 - Idli Sambar (Special)
+  D0712 - Idli Sambar (Large)
+  D0723 - Idli Sambar (Regular)
+
+Restaurant: R029 | Base dish: masala dosa ()
+  D0714 - Masala Dosa (Special)
+  D0717 - Masala Dosa (Regular)
+
+Restaurant: R029 | Base dish: chettinad chicken ()
+  D0721 - Chettinad Chicken (Large)
+  D0722 - Chettinad Chicken (Regular)
+
+Restaurant: R030 | Base dish: paneer tikka salad ()
+  D0731 - Paneer Tikka Salad (Large)
+  D0732 - Paneer Tikka Salad (Combo)
+  D0742 - Paneer Tikka Salad (Special)
+
+Restaurant: R030 | Base dish: millet khichdi ()
+  D0733 - Millet Khichdi (Large)
+  D0739 - Millet Khichdi (Combo)
+  D0740 - Millet Khichdi (Regular)
+
+Restaurant: R030 | Base dish: grilled chicken bowl ()
+  D0734 - Grilled Chicken Bowl (Combo)
+  D0736 - Grilled Chicken Bowl (Large)
+
+Restaurant: R030 | Base dish: sprouts chaat ()
+  D0741 - Sprouts Chaat (Special)
+  D0744 - Sprouts Chaat (Large)
+  D0745 - Sprouts Chaat (Combo)
+
+Restaurant: R031 | Base dish: peanut chikki ()
+  D0756 - Peanut Chikki (Special)
+  D0763 - Peanut Chikki (Large)
+  D0766 - Peanut Chikki (Combo)
+
+Restaurant: R031 | Base dish: fruit custard ()
+  D0757 - Fruit Custard (Regular)
+  D0758 - Fruit Custard (Combo)
+  D0775 - Fruit Custard (Special)
+
+Restaurant: R031 | Base dish: gulab jamun ()
+  D0759 - Gulab Jamun (Regular)
+  D0760 - Gulab Jamun (Special)
+  D0768 - Gulab Jamun (Combo)
+  D0771 - Gulab Jamun (Large)
+
+Restaurant: R031 | Base dish: rasmalai ()
+  D0761 - Rasmalai (Special)
+  D0767 - Rasmalai (Regular)
+  D0769 - Rasmalai (Large)
+
+Restaurant: R031 | Base dish: chocolate brownie ()
+  D0764 - Chocolate Brownie (Regular)
+  D0765 - Chocolate Brownie (Large)
+  D0770 - Chocolate Brownie (Special)
+  D0772 - Chocolate Brownie (Combo)
+
+Restaurant: R032 | Base dish: prawn curry ()
+  D0780 - Prawn Curry (Special)
+  D0787 - Prawn Curry (Large)
+  D0788 - Prawn Curry (Regular)
+
+Restaurant: R032 | Base dish: veg thali (coastal) ()
+  D0781 - Veg Thali (Coastal) (Regular)
+  D0785 - Veg Thali (Coastal) (Special)
+  D0791 - Veg Thali (Coastal) (Combo)
+
+Restaurant: R032 | Base dish: fish fry ()
+  D0782 - Fish Fry (Large)
+  D0790 - Fish Fry (Combo)
+  D0793 - Fish Fry (Regular)
+  D0795 - Fish Fry (Special)
+
+Restaurant: R032 | Base dish: crab masala ()
+  D0783 - Crab Masala (Special)
+  D0786 - Crab Masala (Large)
+  D0800 - Crab Masala (Combo)
+
+Restaurant: R033 | Base dish: kadai paneer ()
+  D0809 - Kadai Paneer (Regular)
+  D0824 - Kadai Paneer (Combo)
+
+Restaurant: R033 | Base dish: rogan josh ()
+  D0810 - Rogan Josh (Large)
+  D0825 - Rogan Josh (Special)
+
+Restaurant: R033 | Base dish: chole bhature ()
+  D0811 - Chole Bhature (Regular)
+  D0823 - Chole Bhature (Combo)
+
+Restaurant: R033 | Base dish: butter chicken ()
+  D0813 - Butter Chicken (Special)
+  D0820 - Butter Chicken (Combo)
+
+Restaurant: R033 | Base dish: aloo paratha ()
+  D0815 - Aloo Paratha (Combo)
+  D0818 - Aloo Paratha (Special)
+
+Restaurant: R033 | Base dish: dal makhani ()
+  D0816 - Dal Makhani (Special)
+  D0817 - Dal Makhani (Large)
+
+Restaurant: R033 | Base dish: jeera rice ()
+  D0819 - Jeera Rice (Special)
+  D0821 - Jeera Rice (Large)
+
+Restaurant: R034 | Base dish: medu vada ()
+  D0833 - Medu Vada (Large)
+  D0835 - Medu Vada (Combo)
+
+Restaurant: R034 | Base dish: chettinad chicken ()
+  D0834 - Chettinad Chicken (Large)
+  D0841 - Chettinad Chicken (Regular)
+  D0843 - Chettinad Chicken (Combo)
+
+Restaurant: R034 | Base dish: masala dosa ()
+  D0838 - Masala Dosa (Regular)
+  D0840 - Masala Dosa (Special)
+  D0844 - Masala Dosa (Large)
+
+Restaurant: R034 | Base dish: lemon rice ()
+  D0845 - Lemon Rice (Large)
+  D0846 - Lemon Rice (Special)
+  D0849 - Lemon Rice (Combo)
+
+Restaurant: R035 | Base dish: veg manchurian ()
+  D0857 - Veg Manchurian (Special)
+  D0866 - Veg Manchurian (Combo)
+
+Restaurant: R035 | Base dish: veg hakka noodles ()
+  D0858 - Veg Hakka Noodles (Regular)
+  D0868 - Veg Hakka Noodles (Special)
+  D0875 - Veg Hakka Noodles (Large)
+
+Restaurant: R035 | Base dish: kung pao chicken ()
+  D0860 - Kung Pao Chicken (Combo)
+  D0861 - Kung Pao Chicken (Regular)
+
+Restaurant: R035 | Base dish: chilli paneer ()
+  D0862 - Chilli Paneer (Large)
+  D0865 - Chilli Paneer (Special)
+  D0869 - Chilli Paneer (Regular)
+
+Restaurant: R036 | Base dish: paneer biryani ()
+  D0881 - Paneer Biryani (Large)
+  D0883 - Paneer Biryani (Combo)
+  D0892 - Paneer Biryani (Regular)
+
+Restaurant: R036 | Base dish: mutton biryani ()
+  D0882 - Mutton Biryani (Special)
+  D0884 - Mutton Biryani (Regular)
+  D0886 - Mutton Biryani (Combo)
+
+Restaurant: R036 | Base dish: hyderabadi chicken biryani ()
+  D0887 - Hyderabadi Chicken Biryani (Combo)
+  D0894 - Hyderabadi Chicken Biryani (Large)
+
+Restaurant: R036 | Base dish: egg biryani ()
+  D0888 - Egg Biryani (Large)
+  D0889 - Egg Biryani (Regular)
+  D0897 - Egg Biryani (Special)
+
+Restaurant: R036 | Base dish: veg dum biryani ()
+  D0890 - Veg Dum Biryani (Large)
+  D0891 - Veg Dum Biryani (Combo)
+  D0896 - Veg Dum Biryani (Special)
+
+Restaurant: R037 | Base dish: pani puri ()
+  D0907 - Pani Puri (Regular)
+  D0911 - Pani Puri (Special)
+  D0919 - Pani Puri (Large)
+
+Restaurant: R037 | Base dish: bhel puri ()
+  D0908 - Bhel Puri (Large)
+  D0918 - Bhel Puri (Regular)
+
+Restaurant: R037 | Base dish: vada pav ()
+  D0909 - Vada Pav (Combo)
+  D0914 - Vada Pav (Regular)
+  D0923 - Vada Pav (Special)
+
+Restaurant: R037 | Base dish: chicken kathi roll ()
+  D0912 - Chicken Kathi Roll (Combo)
+  D0920 - Chicken Kathi Roll (Regular)
+
+Restaurant: R037 | Base dish: pav bhaji ()
+  D0915 - Pav Bhaji (Special)
+  D0916 - Pav Bhaji (Large)
+  D0925 - Pav Bhaji (Combo)
+
+Restaurant: R038 | Base dish: sprouts chaat ()
+  D0931 - Sprouts Chaat (Combo)
+  D0939 - Sprouts Chaat (Large)
+
+Restaurant: R038 | Base dish: quinoa salad ()
+  D0932 - Quinoa Salad (Special)
+  D0935 - Quinoa Salad (Large)
+
+Restaurant: R038 | Base dish: millet khichdi ()
+  D0933 - Millet Khichdi (Combo)
+  D0942 - Millet Khichdi (Regular)
+  D0944 - Millet Khichdi (Special)
+
+Restaurant: R038 | Base dish: paneer tikka salad ()
+  D0937 - Paneer Tikka Salad (Combo)
+  D0947 - Paneer Tikka Salad (Special)
+
+Restaurant: R038 | Base dish: grilled chicken bowl ()
+  D0938 - Grilled Chicken Bowl (Large)
+  D0945 - Grilled Chicken Bowl (Special)
+  D0950 - Grilled Chicken Bowl (Regular)
+
+Restaurant: R039 | Base dish: peanut chikki ()
+  D0956 - Peanut Chikki (Large)
+  D0965 - Peanut Chikki (Special)
+  D0967 - Peanut Chikki (Regular)
+
+Restaurant: R039 | Base dish: rasmalai ()
+  D0957 - Rasmalai (Regular)
+  D0961 - Rasmalai (Combo)
+  D0964 - Rasmalai (Special)
+  D0973 - Rasmalai (Large)
+
+Restaurant: R039 | Base dish: chocolate brownie ()
+  D0958 - Chocolate Brownie (Regular)
+  D0962 - Chocolate Brownie (Combo)
+  D0970 - Chocolate Brownie (Large)
+
+Restaurant: R039 | Base dish: gulab jamun ()
+  D0959 - Gulab Jamun (Special)
+  D0969 - Gulab Jamun (Regular)
+  D0971 - Gulab Jamun (Combo)
+
+Restaurant: R039 | Base dish: fruit custard ()
+  D0960 - Fruit Custard (Large)
+  D0963 - Fruit Custard (Regular)
+  D0968 - Fruit Custard (Special)
+
+Restaurant: R040 | Base dish: crab masala ()
+  D0980 - Crab Masala (Combo)
+  D0984 - Crab Masala (Regular)
+  D0987 - Crab Masala (Large)
+  D0991 - Crab Masala (Special)
+
+Restaurant: R040 | Base dish: veg thali (coastal) ()
+  D0981 - Veg Thali (Coastal) (Regular)
+  D0982 - Veg Thali (Coastal) (Large)
+  D0986 - Veg Thali (Coastal) (Special)
+  D0998 - Veg Thali (Coastal) (Combo)
+
+Restaurant: R040 | Base dish: prawn curry ()
+  D0983 - Prawn Curry (Combo)
+  D0985 - Prawn Curry (Regular)
+  D0995 - Prawn Curry (Large)
+
+Restaurant: R040 | Base dish: fish fry ()
+  D0989 - Fish Fry (Combo)
+  D0990 - Fish Fry (Special)
+  D0994 - Fish Fry (Large)
+
+Restaurant: R041 | Base dish: aloo paratha ()
+  D1010 - Aloo Paratha (Special)
+  D1013 - Aloo Paratha (Regular)
+
+Restaurant: R041 | Base dish: butter chicken ()
+  D1011 - Butter Chicken (Regular)
+  D1021 - Butter Chicken (Special)
+  D1024 - Butter Chicken (Large)
+
+Restaurant: R041 | Base dish: paneer butter masala ()
+  D1012 - Paneer Butter Masala (Regular)
+  D1017 - Paneer Butter Masala (Large)
+
+Restaurant: R042 | Base dish: chettinad chicken ()
+  D1033 - Chettinad Chicken (Large)
+  D1034 - Chettinad Chicken (Combo)
+
+Restaurant: R042 | Base dish: lemon rice ()
+  D1035 - Lemon Rice (Regular)
+  D1039 - Lemon Rice (Large)
+  D1045 - Lemon Rice (Combo)
+
+Restaurant: R042 | Base dish: mysore masala dosa ()
+  D1036 - Mysore Masala Dosa (Special)
+  D1043 - Mysore Masala Dosa (Regular)
+
+Restaurant: R042 | Base dish: masala dosa ()
+  D1038 - Masala Dosa (Special)
+  D1041 - Masala Dosa (Large)
+
+Restaurant: R043 | Base dish: chole bhature ()
+  D1060 - Chole Bhature (Combo)
+  D1065 - Chole Bhature (Special)
+  D1075 - Chole Bhature (Large)
+
+Restaurant: R043 | Base dish: dal makhani ()
+  D1061 - Dal Makhani (Regular)
+  D1068 - Dal Makhani (Special)
+
+Restaurant: R043 | Base dish: paneer butter masala ()
+  D1062 - Paneer Butter Masala (Combo)
+  D1063 - Paneer Butter Masala (Regular)
+  D1064 - Paneer Butter Masala (Special)
+
+Restaurant: R043 | Base dish: kadai paneer ()
+  D1067 - Kadai Paneer (Combo)
+  D1074 - Kadai Paneer (Special)
+
+Restaurant: R043 | Base dish: rogan josh ()
+  D1069 - Rogan Josh (Regular)
+  D1072 - Rogan Josh (Large)
+
+Restaurant: R043 | Base dish: jeera rice ()
+  D1071 - Jeera Rice (Combo)
+  D1073 - Jeera Rice (Large)
+
+Restaurant: R044 | Base dish: mutton biryani ()
+  D1081 - Mutton Biryani (Special)
+  D1089 - Mutton Biryani (Large)
+  D1100 - Mutton Biryani (Combo)
+
+Restaurant: R044 | Base dish: veg dum biryani ()
+  D1082 - Veg Dum Biryani (Special)
+  D1084 - Veg Dum Biryani (Combo)
+
+Restaurant: R044 | Base dish: paneer biryani ()
+  D1083 - Paneer Biryani (Regular)
+  D1086 - Paneer Biryani (Large)
+  D1093 - Paneer Biryani (Combo)
+
+Restaurant: R044 | Base dish: hyderabadi chicken biryani ()
+  D1085 - Hyderabadi Chicken Biryani (Large)
+  D1091 - Hyderabadi Chicken Biryani (Special)
+  D1099 - Hyderabadi Chicken Biryani (Regular)
+
+Restaurant: R044 | Base dish: egg biryani ()
+  D1087 - Egg Biryani (Regular)
+  D1088 - Egg Biryani (Large)
+  D1094 - Egg Biryani (Combo)
+
+Restaurant: R045 | Base dish: bhel puri ()
+  D1107 - Bhel Puri (Combo)
+  D1115 - Bhel Puri (Large)
+  D1123 - Bhel Puri (Special)
+
+Restaurant: R045 | Base dish: chicken kathi roll ()
+  D1108 - Chicken Kathi Roll (Combo)
+  D1119 - Chicken Kathi Roll (Large)
+
+Restaurant: R045 | Base dish: pav bhaji ()
+  D1109 - Pav Bhaji (Combo)
+  D1110 - Pav Bhaji (Special)
+  D1121 - Pav Bhaji (Regular)
+  D1122 - Pav Bhaji (Large)
+
+Restaurant: R045 | Base dish: pani puri ()
+  D1111 - Pani Puri (Regular)
+  D1114 - Pani Puri (Combo)
+  D1124 - Pani Puri (Large)
+
+Restaurant: R045 | Base dish: dabeli ()
+  D1113 - Dabeli (Regular)
+  D1120 - Dabeli (Large)
+
+Restaurant: R046 | Base dish: sprouts chaat ()
+  D1131 - Sprouts Chaat (Combo)
+  D1134 - Sprouts Chaat (Special)
+
+Restaurant: R046 | Base dish: paneer tikka salad ()
+  D1132 - Paneer Tikka Salad (Regular)
+  D1140 - Paneer Tikka Salad (Special)
+  D1145 - Paneer Tikka Salad (Combo)
+
+Restaurant: R046 | Base dish: millet khichdi ()
+  D1133 - Millet Khichdi (Special)
+  D1139 - Millet Khichdi (Large)
+  D1141 - Millet Khichdi (Combo)
+
+Restaurant: R046 | Base dish: quinoa salad ()
+  D1135 - Quinoa Salad (Combo)
+  D1146 - Quinoa Salad (Large)
+  D1147 - Quinoa Salad (Special)
+
+Restaurant: R046 | Base dish: grilled chicken bowl ()
+  D1136 - Grilled Chicken Bowl (Large)
+  D1137 - Grilled Chicken Bowl (Combo)
+
+Restaurant: R047 | Base dish: chocolate brownie ()
+  D1157 - Chocolate Brownie (Large)
+  D1166 - Chocolate Brownie (Regular)
+  D1173 - Chocolate Brownie (Special)
+
+Restaurant: R047 | Base dish: fruit custard ()
+  D1158 - Fruit Custard (Regular)
+  D1161 - Fruit Custard (Large)
+  D1164 - Fruit Custard (Combo)
+
+Restaurant: R047 | Base dish: peanut chikki ()
+  D1159 - Peanut Chikki (Large)
+  D1170 - Peanut Chikki (Combo)
+  D1174 - Peanut Chikki (Special)
+
+Restaurant: R047 | Base dish: gulab jamun ()
+  D1163 - Gulab Jamun (Large)
+  D1165 - Gulab Jamun (Combo)
+  D1171 - Gulab Jamun (Special)
+
+Restaurant: R048 | Base dish: fish fry ()
+  D1180 - Fish Fry (Special)
+  D1183 - Fish Fry (Regular)
+  D1196 - Fish Fry (Combo)
+  D1199 - Fish Fry (Large)
+
+Restaurant: R048 | Base dish: crab masala ()
+  D1181 - Crab Masala (Regular)
+  D1185 - Crab Masala (Combo)
+  D1189 - Crab Masala (Special)
+
+Restaurant: R048 | Base dish: prawn curry ()
+  D1182 - Prawn Curry (Regular)
+  D1187 - Prawn Curry (Combo)
+  D1195 - Prawn Curry (Special)
+  D1198 - Prawn Curry (Large)
+
+Restaurant: R048 | Base dish: veg thali (coastal) ()
+  D1184 - Veg Thali (Coastal) (Combo)
+  D1188 - Veg Thali (Coastal) (Regular)
+  D1200 - Veg Thali (Coastal) (Special)
+
+Restaurant: R049 | Base dish: chole bhature ()
+  D1209 - Chole Bhature (Combo)
+  D1221 - Chole Bhature (Special)
+
+Restaurant: R049 | Base dish: rogan josh ()
+  D1210 - Rogan Josh (Special)
+  D1219 - Rogan Josh (Large)
+
+Restaurant: R049 | Base dish: butter chicken ()
+  D1212 - Butter Chicken (Large)
+  D1217 - Butter Chicken (Special)
+
+Restaurant: R049 | Base dish: paneer butter masala ()
+  D1214 - Paneer Butter Masala (Combo)
+  D1215 - Paneer Butter Masala (Regular)
+  D1218 - Paneer Butter Masala (Special)
+
+Restaurant: R049 | Base dish: kadai paneer ()
+  D1216 - Kadai Paneer (Combo)
+  D1220 - Kadai Paneer (Regular)
+
+Restaurant: R049 | Base dish: aloo paratha ()
+  D1224 - Aloo Paratha (Large)
+  D1225 - Aloo Paratha (Combo)
+
+Restaurant: R050 | Base dish: bhel puri ()
+  D1232 - Bhel Puri (Large)
+  D1243 - Bhel Puri (Combo)
+
+Restaurant: R050 | Base dish: chicken kathi roll ()
+  D1233 - Chicken Kathi Roll (Regular)
+  D1239 - Chicken Kathi Roll (Large)
+
+Restaurant: R050 | Base dish: dabeli ()
+  D1234 - Dabeli (Large)
+  D1240 - Dabeli (Combo)
+
+Restaurant: R050 | Base dish: vada pav ()
+  D1235 - Vada Pav (Regular)
+  D1242 - Vada Pav (Combo)
+  D1247 - Vada Pav (Large)
+
+Restaurant: R050 | Base dish: pani puri ()
+  D1238 - Pani Puri (Special)
+  D1244 - Pani Puri (Large)
+
+Restaurant: R050 | Base dish: pav bhaji ()
+  D1241 - Pav Bhaji (Large)
+  D1246 - Pav Bhaji (Combo)
+  D1249 - Pav Bhaji (Regular)
+  D1250 - Pav Bhaji (Special)
+
+Restaurant: R051 | Base dish: veg hakka noodles ()
+  D1258 - Veg Hakka Noodles (Regular)
+  D1270 - Veg Hakka Noodles (Large)
+
+Restaurant: R051 | Base dish: kung pao chicken ()
+  D1259 - Kung Pao Chicken (Regular)
+  D1261 - Kung Pao Chicken (Large)
+  D1274 - Kung Pao Chicken (Combo)
+
+Restaurant: R051 | Base dish: chilli paneer ()
+  D1260 - Chilli Paneer (Combo)
+  D1268 - Chilli Paneer (Large)
+
+Restaurant: R051 | Base dish: veg manchurian ()
+  D1265 - Veg Manchurian (Special)
+  D1267 - Veg Manchurian (Combo)
+  D1269 - Veg Manchurian (Regular)
+
+Restaurant: R052 | Base dish: veg dum biryani ()
+  D1281 - Veg Dum Biryani (Regular)
+  D1290 - Veg Dum Biryani (Large)
+
+Restaurant: R052 | Base dish: paneer biryani ()
+  D1282 - Paneer Biryani (Regular)
+  D1285 - Paneer Biryani (Special)
+  D1298 - Paneer Biryani (Combo)
+
+Restaurant: R052 | Base dish: egg biryani ()
+  D1283 - Egg Biryani (Regular)
+  D1288 - Egg Biryani (Special)
+  D1293 - Egg Biryani (Combo)
+
+Restaurant: R052 | Base dish: hyderabadi chicken biryani ()
+  D1284 - Hyderabadi Chicken Biryani (Large)
+  D1291 - Hyderabadi Chicken Biryani (Regular)
+
+Restaurant: R052 | Base dish: mutton biryani ()
+  D1294 - Mutton Biryani (Special)
+  D1296 - Mutton Biryani (Regular)
+  D1297 - Mutton Biryani (Combo)
+
+Restaurant: R053 | Base dish: dabeli ()
+  D1308 - Dabeli (Special)
+  D1309 - Dabeli (Combo)
+  D1312 - Dabeli (Large)
+  D1316 - Dabeli (Regular)
+
+Restaurant: R053 | Base dish: pav bhaji ()
+  D1311 - Pav Bhaji (Large)
+  D1319 - Pav Bhaji (Regular)
+  D1324 - Pav Bhaji (Combo)
+
+Restaurant: R053 | Base dish: bhel puri ()
+  D1313 - Bhel Puri (Large)
+  D1317 - Bhel Puri (Special)
+  D1322 - Bhel Puri (Regular)
+
+Restaurant: R053 | Base dish: chicken kathi roll ()
+  D1314 - Chicken Kathi Roll (Regular)
+  D1320 - Chicken Kathi Roll (Combo)
+  D1325 - Chicken Kathi Roll (Large)
+
+Restaurant: R053 | Base dish: pani puri ()
+  D1315 - Pani Puri (Large)
+  D1318 - Pani Puri (Combo)
+
+Restaurant: R054 | Base dish: quinoa salad ()
+  D1331 - Quinoa Salad (Special)
+  D1334 - Quinoa Salad (Regular)
+
+Restaurant: R054 | Base dish: paneer tikka salad ()
+  D1332 - Paneer Tikka Salad (Regular)
+  D1345 - Paneer Tikka Salad (Special)
+  D1349 - Paneer Tikka Salad (Large)
+
+Restaurant: R054 | Base dish: millet khichdi ()
+  D1333 - Millet Khichdi (Large)
+  D1336 - Millet Khichdi (Special)
+  D1350 - Millet Khichdi (Regular)
+
+Restaurant: R054 | Base dish: grilled chicken bowl ()
+  D1337 - Grilled Chicken Bowl (Regular)
+  D1341 - Grilled Chicken Bowl (Special)
+
+Restaurant: R054 | Base dish: sprouts chaat ()
+  D1338 - Sprouts Chaat (Combo)
+  D1339 - Sprouts Chaat (Special)
+  D1343 - Sprouts Chaat (Large)
+
+Restaurant: R055 | Base dish: peanut chikki ()
+  D1356 - Peanut Chikki (Combo)
+  D1367 - Peanut Chikki (Regular)
+  D1370 - Peanut Chikki (Large)
+
+Restaurant: R055 | Base dish: chocolate brownie ()
+  D1357 - Chocolate Brownie (Large)
+  D1361 - Chocolate Brownie (Regular)
+  D1373 - Chocolate Brownie (Combo)
+
+Restaurant: R055 | Base dish: rasmalai ()
+  D1358 - Rasmalai (Large)
+  D1369 - Rasmalai (Combo)
+
+Restaurant: R055 | Base dish: fruit custard ()
+  D1359 - Fruit Custard (Special)
+  D1366 - Fruit Custard (Combo)
+  D1371 - Fruit Custard (Regular)
+
+Restaurant: R055 | Base dish: gulab jamun ()
+  D1360 - Gulab Jamun (Special)
+  D1364 - Gulab Jamun (Regular)
+  D1372 - Gulab Jamun (Combo)
+
+Restaurant: R056 | Base dish: prawn curry ()
+  D1380 - Prawn Curry (Regular)
+  D1387 - Prawn Curry (Combo)
+  D1392 - Prawn Curry (Special)
+
+Restaurant: R056 | Base dish: fish fry ()
+  D1381 - Fish Fry (Large)
+  D1384 - Fish Fry (Combo)
+  D1395 - Fish Fry (Special)
+
+Restaurant: R056 | Base dish: veg thali (coastal) ()
+  D1382 - Veg Thali (Coastal) (Regular)
+  D1385 - Veg Thali (Coastal) (Combo)
+  D1390 - Veg Thali (Coastal) (Large)
+
+Restaurant: R056 | Base dish: crab masala ()
+  D1386 - Crab Masala (Large)
+  D1391 - Crab Masala (Special)
+  D1394 - Crab Masala (Combo)
+
+Restaurant: R057 | Base dish: grilled chicken bowl ()
+  D1406 - Grilled Chicken Bowl (Regular)
+  D1409 - Grilled Chicken Bowl (Special)
+  D1422 - Grilled Chicken Bowl (Large)
+
+Restaurant: R057 | Base dish: millet khichdi ()
+  D1407 - Millet Khichdi (Special)
+  D1412 - Millet Khichdi (Regular)
+  D1414 - Millet Khichdi (Large)
+
+Restaurant: R057 | Base dish: sprouts chaat ()
+  D1408 - Sprouts Chaat (Combo)
+  D1415 - Sprouts Chaat (Special)
+
+Restaurant: R057 | Base dish: quinoa salad ()
+  D1410 - Quinoa Salad (Large)
+  D1420 - Quinoa Salad (Regular)
+
+Restaurant: R057 | Base dish: paneer tikka salad ()
+  D1411 - Paneer Tikka Salad (Special)
+  D1418 - Paneer Tikka Salad (Regular)
+
+Restaurant: R058 | Base dish: idli sambar ()
+  D1434 - Idli Sambar (Regular)
+  D1438 - Idli Sambar (Large)
+  D1450 - Idli Sambar (Combo)
+
+Restaurant: R058 | Base dish: mysore masala dosa ()
+  D1435 - Mysore Masala Dosa (Special)
+  D1436 - Mysore Masala Dosa (Large)
+
+Restaurant: R058 | Base dish: medu vada ()
+  D1439 - Medu Vada (Large)
+  D1441 - Medu Vada (Regular)
+  D1447 - Medu Vada (Combo)
+
+Restaurant: R059 | Base dish: chilli paneer ()
+  D1457 - Chilli Paneer (Combo)
+  D1474 - Chilli Paneer (Large)
+
+Restaurant: R059 | Base dish: schezwan fried rice ()
+  D1458 - Schezwan Fried Rice (Special)
+  D1472 - Schezwan Fried Rice (Combo)
+  D1475 - Schezwan Fried Rice (Regular)
+
+Restaurant: R059 | Base dish: kung pao chicken ()
+  D1459 - Kung Pao Chicken (Combo)
+  D1473 - Kung Pao Chicken (Regular)
+
+Restaurant: R059 | Base dish: veg manchurian ()
+  D1460 - Veg Manchurian (Regular)
+  D1461 - Veg Manchurian (Special)
+  D1465 - Veg Manchurian (Combo)
+
+Restaurant: R059 | Base dish: veg hakka noodles ()
+  D1463 - Veg Hakka Noodles (Special)
+  D1466 - Veg Hakka Noodles (Combo)
+
+Restaurant: R060 | Base dish: hyderabadi chicken biryani ()
+  D1481 - Hyderabadi Chicken Biryani (Special)
+  D1495 - Hyderabadi Chicken Biryani (Regular)
+
+Restaurant: R060 | Base dish: egg biryani ()
+  D1482 - Egg Biryani (Special)
+  D1486 - Egg Biryani (Regular)
+  D1489 - Egg Biryani (Combo)
+
+Restaurant: R060 | Base dish: mutton biryani ()
+  D1483 - Mutton Biryani (Large)
+  D1494 - Mutton Biryani (Combo)
+  D1497 - Mutton Biryani (Special)
+
+Restaurant: R060 | Base dish: veg dum biryani ()
+  D1487 - Veg Dum Biryani (Combo)
+  D1488 - Veg Dum Biryani (Large)
+  D1496 - Veg Dum Biryani (Special)
+
+Restaurant: R060 | Base dish: paneer biryani ()
+  D1490 - Paneer Biryani (Regular)
+  D1499 - Paneer Biryani (Large)
+  D1500 - Paneer Biryani (Combo)
+
+Restaurant: R061 | Base dish: dabeli ()
+  D1507 - Dabeli (Large)
+  D1515 - Dabeli (Regular)
+
+Restaurant: R061 | Base dish: bhel puri ()
+  D1508 - Bhel Puri (Large)
+  D1517 - Bhel Puri (Special)
+
+Restaurant: R061 | Base dish: pav bhaji ()
+  D1509 - Pav Bhaji (Special)
+  D1511 - Pav Bhaji (Large)
+  D1522 - Pav Bhaji (Combo)
+
+Restaurant: R061 | Base dish: chicken kathi roll ()
+  D1510 - Chicken Kathi Roll (Combo)
+  D1525 - Chicken Kathi Roll (Regular)
+
+Restaurant: R061 | Base dish: pani puri ()
+  D1512 - Pani Puri (Large)
+  D1518 - Pani Puri (Regular)
+  D1519 - Pani Puri (Combo)
+
+Restaurant: R061 | Base dish: vada pav ()
+  D1513 - Vada Pav (Combo)
+  D1521 - Vada Pav (Large)
+  D1523 - Vada Pav (Special)
+
+Restaurant: R062 | Base dish: quinoa salad ()
+  D1531 - Quinoa Salad (Special)
+  D1532 - Quinoa Salad (Regular)
+  D1550 - Quinoa Salad (Combo)
+
+Restaurant: R062 | Base dish: sprouts chaat ()
+  D1533 - Sprouts Chaat (Combo)
+  D1537 - Sprouts Chaat (Regular)
+  D1540 - Sprouts Chaat (Large)
+  D1543 - Sprouts Chaat (Special)
+
+Restaurant: R062 | Base dish: grilled chicken bowl ()
+  D1534 - Grilled Chicken Bowl (Special)
+  D1542 - Grilled Chicken Bowl (Regular)
+
+Restaurant: R062 | Base dish: millet khichdi ()
+  D1535 - Millet Khichdi (Combo)
+  D1544 - Millet Khichdi (Large)
+
+Restaurant: R062 | Base dish: paneer tikka salad ()
+  D1536 - Paneer Tikka Salad (Large)
+  D1538 - Paneer Tikka Salad (Combo)
+  D1545 - Paneer Tikka Salad (Special)
+
+Restaurant: R063 | Base dish: fruit custard ()
+  D1556 - Fruit Custard (Combo)
+  D1558 - Fruit Custard (Large)
+  D1573 - Fruit Custard (Special)
+
+Restaurant: R063 | Base dish: chocolate brownie ()
+  D1557 - Chocolate Brownie (Special)
+  D1564 - Chocolate Brownie (Large)
+  D1566 - Chocolate Brownie (Regular)
+
+Restaurant: R063 | Base dish: gulab jamun ()
+  D1559 - Gulab Jamun (Special)
+  D1560 - Gulab Jamun (Large)
+  D1572 - Gulab Jamun (Combo)
+  D1574 - Gulab Jamun (Regular)
+
+Restaurant: R063 | Base dish: rasmalai ()
+  D1562 - Rasmalai (Large)
+  D1563 - Rasmalai (Combo)
+
+Restaurant: R063 | Base dish: peanut chikki ()
+  D1565 - Peanut Chikki (Regular)
+  D1568 - Peanut Chikki (Large)
+
+Restaurant: R064 | Base dish: mysore masala dosa ()
+  D1583 - Mysore Masala Dosa (Combo)
+  D1586 - Mysore Masala Dosa (Regular)
+
+Restaurant: R064 | Base dish: medu vada ()
+  D1584 - Medu Vada (Special)
+  D1590 - Medu Vada (Large)
+  D1599 - Medu Vada (Combo)
+
+Restaurant: R064 | Base dish: lemon rice ()
+  D1585 - Lemon Rice (Large)
+  D1591 - Lemon Rice (Regular)
+
+Restaurant: R064 | Base dish: masala dosa ()
+  D1588 - Masala Dosa (Regular)
+  D1598 - Masala Dosa (Special)
+  D1600 - Masala Dosa (Combo)
+
+Restaurant: R065 | Base dish: chole bhature ()
+  D1609 - Chole Bhature (Combo)
+  D1625 - Chole Bhature (Regular)
+
+Restaurant: R065 | Base dish: paneer butter masala ()
+  D1610 - Paneer Butter Masala (Combo)
+  D1612 - Paneer Butter Masala (Large)
+
+Restaurant: R065 | Base dish: jeera rice ()
+  D1613 - Jeera Rice (Combo)
+  D1619 - Jeera Rice (Special)
+  D1624 - Jeera Rice (Large)
+
+Restaurant: R065 | Base dish: rogan josh ()
+  D1614 - Rogan Josh (Large)
+  D1617 - Rogan Josh (Regular)
+
+Restaurant: R065 | Base dish: kadai paneer ()
+  D1615 - Kadai Paneer (Regular)
+  D1623 - Kadai Paneer (Special)
+
+Restaurant: R065 | Base dish: aloo paratha ()
+  D1616 - Aloo Paratha (Large)
+  D1622 - Aloo Paratha (Combo)
+
+Restaurant: R066 | Base dish: chettinad chicken ()
+  D1634 - Chettinad Chicken (Combo)
+  D1648 - Chettinad Chicken (Special)
+
+Restaurant: R066 | Base dish: masala dosa ()
+  D1635 - Masala Dosa (Regular)
+  D1645 - Masala Dosa (Special)
+
+Restaurant: R066 | Base dish: mysore masala dosa ()
+  D1637 - Mysore Masala Dosa (Combo)
+  D1650 - Mysore Masala Dosa (Large)
+
+Restaurant: R066 | Base dish: idli sambar ()
+  D1638 - Idli Sambar (Regular)
+  D1642 - Idli Sambar (Combo)
+
+Restaurant: R066 | Base dish: medu vada ()
+  D1639 - Medu Vada (Regular)
+  D1640 - Medu Vada (Large)
+  D1641 - Medu Vada (Special)
+
+Restaurant: R067 | Base dish: veg hakka noodles ()
+  D1657 - Veg Hakka Noodles (Regular)
+  D1659 - Veg Hakka Noodles (Special)
+  D1663 - Veg Hakka Noodles (Combo)
+
+Restaurant: R067 | Base dish: kung pao chicken ()
+  D1658 - Kung Pao Chicken (Special)
+  D1668 - Kung Pao Chicken (Regular)
+
+Restaurant: R067 | Base dish: veg manchurian ()
+  D1660 - Veg Manchurian (Special)
+  D1666 - Veg Manchurian (Combo)
+  D1670 - Veg Manchurian (Regular)
+
+Restaurant: R067 | Base dish: chilli paneer ()
+  D1662 - Chilli Paneer (Regular)
+  D1673 - Chilli Paneer (Combo)
+  D1675 - Chilli Paneer (Large)
+
+Restaurant: R067 | Base dish: egg fried rice ()
+  D1664 - Egg Fried Rice (Special)
+  D1671 - Egg Fried Rice (Regular)
+
+Restaurant: R067 | Base dish: schezwan fried rice ()
+  D1665 - Schezwan Fried Rice (Regular)
+  D1667 - Schezwan Fried Rice (Combo)
+
+Restaurant: R068 | Base dish: mutton biryani ()
+  D1681 - Mutton Biryani (Special)
+  D1691 - Mutton Biryani (Large)
+
+Restaurant: R068 | Base dish: veg dum biryani ()
+  D1682 - Veg Dum Biryani (Regular)
+  D1685 - Veg Dum Biryani (Large)
+  D1696 - Veg Dum Biryani (Combo)
+
+Restaurant: R068 | Base dish: paneer biryani ()
+  D1683 - Paneer Biryani (Combo)
+  D1686 - Paneer Biryani (Special)
+  D1700 - Paneer Biryani (Regular)
+
+Restaurant: R068 | Base dish: hyderabadi chicken biryani ()
+  D1684 - Hyderabadi Chicken Biryani (Special)
+  D1687 - Hyderabadi Chicken Biryani (Regular)
+
+Restaurant: R068 | Base dish: egg biryani ()
+  D1688 - Egg Biryani (Large)
+  D1692 - Egg Biryani (Special)
+
+Restaurant: R069 | Base dish: bhel puri ()
+  D1707 - Bhel Puri (Regular)
+  D1717 - Bhel Puri (Large)
+
+Restaurant: R069 | Base dish: chicken kathi roll ()
+  D1708 - Chicken Kathi Roll (Combo)
+  D1715 - Chicken Kathi Roll (Regular)
+
+Restaurant: R069 | Base dish: pani puri ()
+  D1709 - Pani Puri (Special)
+  D1718 - Pani Puri (Combo)
+
+Restaurant: R069 | Base dish: vada pav ()
+  D1710 - Vada Pav (Special)
+  D1713 - Vada Pav (Regular)
+
+Restaurant: R069 | Base dish: dabeli ()
+  D1714 - Dabeli (Combo)
+  D1720 - Dabeli (Regular)
+
+Restaurant: R070 | Base dish: sprouts chaat ()
+  D1731 - Sprouts Chaat (Special)
+  D1734 - Sprouts Chaat (Combo)
+  D1735 - Sprouts Chaat (Large)
+
+Restaurant: R070 | Base dish: paneer tikka salad ()
+  D1732 - Paneer Tikka Salad (Large)
+  D1740 - Paneer Tikka Salad (Combo)
+  D1741 - Paneer Tikka Salad (Special)
+
+Restaurant: R070 | Base dish: millet khichdi ()
+  D1733 - Millet Khichdi (Large)
+  D1736 - Millet Khichdi (Special)
+  D1743 - Millet Khichdi (Regular)
+
+Restaurant: R070 | Base dish: quinoa salad ()
+  D1737 - Quinoa Salad (Large)
+  D1742 - Quinoa Salad (Regular)
+  D1750 - Quinoa Salad (Special)
+
+Restaurant: R070 | Base dish: grilled chicken bowl ()
+  D1739 - Grilled Chicken Bowl (Combo)
+  D1747 - Grilled Chicken Bowl (Large)
+  D1749 - Grilled Chicken Bowl (Regular)
+
+Restaurant: R071 | Base dish: idli sambar ()
+  D1759 - Idli Sambar (Large)
+  D1767 - Idli Sambar (Regular)
+
+Restaurant: R071 | Base dish: masala dosa ()
+  D1760 - Masala Dosa (Combo)
+  D1762 - Masala Dosa (Special)
+  D1775 - Masala Dosa (Large)
+
+Restaurant: R071 | Base dish: medu vada ()
+  D1763 - Medu Vada (Combo)
+  D1765 - Medu Vada (Special)
+  D1774 - Medu Vada (Regular)
+
+Restaurant: R071 | Base dish: chettinad chicken ()
+  D1764 - Chettinad Chicken (Large)
+  D1770 - Chettinad Chicken (Special)
+
+Restaurant: R072 | Base dish: fish fry ()
+  D1780 - Fish Fry (Regular)
+  D1783 - Fish Fry (Large)
+  D1788 - Fish Fry (Combo)
+  D1796 - Fish Fry (Special)
+
+Restaurant: R072 | Base dish: prawn curry ()
+  D1781 - Prawn Curry (Large)
+  D1782 - Prawn Curry (Combo)
+  D1797 - Prawn Curry (Special)
+
+Restaurant: R072 | Base dish: veg thali (coastal) ()
+  D1784 - Veg Thali (Coastal) (Special)
+  D1790 - Veg Thali (Coastal) (Regular)
+  D1793 - Veg Thali (Coastal) (Combo)
+
+Restaurant: R072 | Base dish: crab masala ()
+  D1785 - Crab Masala (Large)
+  D1795 - Crab Masala (Special)
+
+Restaurant: R073 | Base dish: jeera rice ()
+  D1810 - Jeera Rice (Large)
+  D1823 - Jeera Rice (Regular)
+
+Restaurant: R073 | Base dish: chole bhature ()
+  D1812 - Chole Bhature (Regular)
+  D1814 - Chole Bhature (Large)
+  D1820 - Chole Bhature (Special)
+
+Restaurant: R073 | Base dish: kadai paneer ()
+  D1815 - Kadai Paneer (Regular)
+  D1816 - Kadai Paneer (Large)
+  D1824 - Kadai Paneer (Special)
+
+Restaurant: R073 | Base dish: paneer butter masala ()
+  D1817 - Paneer Butter Masala (Special)
+  D1819 - Paneer Butter Masala (Large)
+
+Restaurant: R074 | Base dish: idli sambar ()
+  D1833 - Idli Sambar (Regular)
+  D1836 - Idli Sambar (Large)
+
+Restaurant: R074 | Base dish: lemon rice ()
+  D1835 - Lemon Rice (Special)
+  D1847 - Lemon Rice (Combo)
+  D1848 - Lemon Rice (Regular)
+
+Restaurant: R074 | Base dish: masala dosa ()
+  D1840 - Masala Dosa (Combo)
+  D1845 - Masala Dosa (Regular)
+
+Restaurant: R075 | Base dish: veg manchurian ()
+  D1857 - Veg Manchurian (Special)
+  D1875 - Veg Manchurian (Regular)
+
+Restaurant: R075 | Base dish: schezwan fried rice ()
+  D1858 - Schezwan Fried Rice (Large)
+  D1865 - Schezwan Fried Rice (Combo)
+  D1868 - Schezwan Fried Rice (Regular)
+
+Restaurant: R075 | Base dish: egg fried rice ()
+  D1859 - Egg Fried Rice (Combo)
+  D1863 - Egg Fried Rice (Special)
+  D1869 - Egg Fried Rice (Large)
+
+Restaurant: R075 | Base dish: chilli paneer ()
+  D1862 - Chilli Paneer (Large)
+  D1871 - Chilli Paneer (Special)
+
+Restaurant: R076 | Base dish: egg biryani ()
+  D1881 - Egg Biryani (Combo)
+  D1882 - Egg Biryani (Regular)
+  D1883 - Egg Biryani (Special)
+
+Restaurant: R076 | Base dish: veg dum biryani ()
+  D1884 - Veg Dum Biryani (Special)
+  D1886 - Veg Dum Biryani (Large)
+
+Restaurant: R076 | Base dish: paneer biryani ()
+  D1885 - Paneer Biryani (Combo)
+  D1887 - Paneer Biryani (Special)
+  D1893 - Paneer Biryani (Regular)
+
+Restaurant: R076 | Base dish: mutton biryani ()
+  D1888 - Mutton Biryani (Combo)
+  D1894 - Mutton Biryani (Special)
+  D1896 - Mutton Biryani (Regular)
+
+Restaurant: R076 | Base dish: hyderabadi chicken biryani ()
+  D1889 - Hyderabadi Chicken Biryani (Special)
+  D1897 - Hyderabadi Chicken Biryani (Regular)
+  D1898 - Hyderabadi Chicken Biryani (Combo)
+
+Restaurant: R077 | Base dish: vada pav ()
+  D1907 - Vada Pav (Regular)
+  D1909 - Vada Pav (Special)
+
+Restaurant: R077 | Base dish: pani puri ()
+  D1908 - Pani Puri (Regular)
+  D1910 - Pani Puri (Large)
+  D1912 - Pani Puri (Special)
+
+Restaurant: R077 | Base dish: bhel puri ()
+  D1911 - Bhel Puri (Regular)
+  D1918 - Bhel Puri (Combo)
+  D1922 - Bhel Puri (Special)
+
+Restaurant: R077 | Base dish: chicken kathi roll ()
+  D1913 - Chicken Kathi Roll (Special)
+  D1915 - Chicken Kathi Roll (Combo)
+
+Restaurant: R077 | Base dish: pav bhaji ()
+  D1914 - Pav Bhaji (Large)
+  D1917 - Pav Bhaji (Special)
+  D1921 - Pav Bhaji (Regular)
+
+Restaurant: R077 | Base dish: dabeli ()
+  D1916 - Dabeli (Combo)
+  D1923 - Dabeli (Large)
+  D1924 - Dabeli (Special)
+
+Restaurant: R078 | Base dish: chole bhature ()
+  D1934 - Chole Bhature (Combo)
+  D1948 - Chole Bhature (Large)
+
+Restaurant: R078 | Base dish: kadai paneer ()
+  D1935 - Kadai Paneer (Regular)
+  D1947 - Kadai Paneer (Combo)
+
+Restaurant: R078 | Base dish: rogan josh ()
+  D1936 - Rogan Josh (Combo)
+  D1942 - Rogan Josh (Special)
+  D1945 - Rogan Josh (Regular)
+
+Restaurant: R078 | Base dish: jeera rice ()
+  D1937 - Jeera Rice (Regular)
+  D1943 - Jeera Rice (Large)
+  D1946 - Jeera Rice (Combo)
+
+Restaurant: R078 | Base dish: aloo paratha ()
+  D1938 - Aloo Paratha (Regular)
+  D1939 - Aloo Paratha (Combo)
+
+Restaurant: R078 | Base dish: paneer butter masala ()
+  D1940 - Paneer Butter Masala (Special)
+  D1944 - Paneer Butter Masala (Combo)
+
+Restaurant: R079 | Base dish: fruit custard ()
+  D1956 - Fruit Custard (Large)
+  D1963 - Fruit Custard (Combo)
+  D1964 - Fruit Custard (Regular)
+
+Restaurant: R079 | Base dish: peanut chikki ()
+  D1957 - Peanut Chikki (Combo)
+  D1966 - Peanut Chikki (Regular)
+  D1969 - Peanut Chikki (Large)
+
+Restaurant: R079 | Base dish: rasmalai ()
+  D1958 - Rasmalai (Combo)
+  D1975 - Rasmalai (Large)
+
+Restaurant: R079 | Base dish: gulab jamun ()
+  D1959 - Gulab Jamun (Regular)
+  D1967 - Gulab Jamun (Special)
+
+Restaurant: R079 | Base dish: chocolate brownie ()
+  D1961 - Chocolate Brownie (Combo)
+  D1973 - Chocolate Brownie (Special)
+
+Restaurant: R080 | Base dish: crab masala ()
+  D1980 - Crab Masala (Combo)
+  D1981 - Crab Masala (Large)
+  D1983 - Crab Masala (Special)
+
+Restaurant: R080 | Base dish: veg thali (coastal) ()
+  D1982 - Veg Thali (Coastal) (Combo)
+  D1989 - Veg Thali (Coastal) (Regular)
+  D1992 - Veg Thali (Coastal) (Special)
+
+Restaurant: R080 | Base dish: prawn curry ()
+  D1984 - Prawn Curry (Combo)
+  D1986 - Prawn Curry (Special)
+  D1991 - Prawn Curry (Regular)
+  D1994 - Prawn Curry (Large)
+
+Restaurant: R080 | Base dish: fish fry ()
+  D1985 - Fish Fry (Special)
+  D1987 - Fish Fry (Combo)
+  D1990 - Fish Fry (Large)
+  D1995 - Fish Fry (Regular)
+
+Restaurant: R081 | Base dish: aloo paratha ()
+  D2009 - Aloo Paratha (Combo)
+  D2015 - Aloo Paratha (Regular)
+
+Restaurant: R081 | Base dish: paneer butter masala ()
+  D2010 - Paneer Butter Masala (Regular)
+  D2011 - Paneer Butter Masala (Large)
+
+Restaurant: R081 | Base dish: dal makhani ()
+  D2012 - Dal Makhani (Regular)
+  D2022 - Dal Makhani (Combo)
+  D2024 - Dal Makhani (Large)
+
+Restaurant: R081 | Base dish: kadai paneer ()
+  D2014 - Kadai Paneer (Large)
+  D2017 - Kadai Paneer (Regular)
+
+Restaurant: R081 | Base dish: rogan josh ()
+  D2016 - Rogan Josh (Large)
+  D2018 - Rogan Josh (Regular)
+  D2019 - Rogan Josh (Combo)
+  D2021 - Rogan Josh (Special)
+
+Restaurant: R081 | Base dish: butter chicken ()
+  D2020 - Butter Chicken (Special)
+  D2025 - Butter Chicken (Regular)
+
+Restaurant: R082 | Base dish: medu vada ()
+  D2033 - Medu Vada (Regular)
+  D2049 - Medu Vada (Large)
+
+Restaurant: R082 | Base dish: chettinad chicken ()
+  D2036 - Chettinad Chicken (Regular)
+  D2038 - Chettinad Chicken (Combo)
+
+Restaurant: R082 | Base dish: lemon rice ()
+  D2039 - Lemon Rice (Combo)
+  D2046 - Lemon Rice (Special)
+
+Restaurant: R082 | Base dish: mysore masala dosa ()
+  D2042 - Mysore Masala Dosa (Large)
+  D2047 - Mysore Masala Dosa (Regular)
+
+Restaurant: R083 | Base dish: chilli paneer ()
+  D2057 - Chilli Paneer (Special)
+  D2061 - Chilli Paneer (Combo)
+  D2063 - Chilli Paneer (Regular)
+
+Restaurant: R083 | Base dish: schezwan fried rice ()
+  D2058 - Schezwan Fried Rice (Large)
+  D2071 - Schezwan Fried Rice (Special)
+  D2075 - Schezwan Fried Rice (Regular)
+
+Restaurant: R083 | Base dish: egg fried rice ()
+  D2064 - Egg Fried Rice (Combo)
+  D2068 - Egg Fried Rice (Regular)
+
+Restaurant: R083 | Base dish: veg manchurian ()
+  D2065 - Veg Manchurian (Special)
+  D2070 - Veg Manchurian (Regular)
+  D2072 - Veg Manchurian (Combo)
+
+Restaurant: R083 | Base dish: kung pao chicken ()
+  D2066 - Kung Pao Chicken (Combo)
+  D2067 - Kung Pao Chicken (Regular)
+  D2069 - Kung Pao Chicken (Large)
+
+Restaurant: R084 | Base dish: veg dum biryani ()
+  D2081 - Veg Dum Biryani (Combo)
+  D2088 - Veg Dum Biryani (Special)
+  D2095 - Veg Dum Biryani (Regular)
+
+Restaurant: R084 | Base dish: paneer biryani ()
+  D2082 - Paneer Biryani (Special)
+  D2086 - Paneer Biryani (Combo)
+
+Restaurant: R084 | Base dish: mutton biryani ()
+  D2083 - Mutton Biryani (Regular)
+  D2085 - Mutton Biryani (Large)
+  D2091 - Mutton Biryani (Special)
+
+Restaurant: R084 | Base dish: egg biryani ()
+  D2084 - Egg Biryani (Large)
+  D2092 - Egg Biryani (Special)
+  D2094 - Egg Biryani (Combo)
+  D2097 - Egg Biryani (Regular)
+
+Restaurant: R084 | Base dish: hyderabadi chicken biryani ()
+  D2089 - Hyderabadi Chicken Biryani (Combo)
+  D2090 - Hyderabadi Chicken Biryani (Regular)
+  D2100 - Hyderabadi Chicken Biryani (Large)
+
+Restaurant: R085 | Base dish: medu vada ()
+  D2109 - Medu Vada (Combo)
+  D2124 - Medu Vada (Special)
+
+Restaurant: R085 | Base dish: mysore masala dosa ()
+  D2110 - Mysore Masala Dosa (Special)
+  D2111 - Mysore Masala Dosa (Regular)
+
+Restaurant: R085 | Base dish: idli sambar ()
+  D2112 - Idli Sambar (Regular)
+  D2119 - Idli Sambar (Combo)
+
+Restaurant: R085 | Base dish: masala dosa ()
+  D2113 - Masala Dosa (Regular)
+  D2118 - Masala Dosa (Large)
+
+Restaurant: R085 | Base dish: chettinad chicken ()
+  D2121 - Chettinad Chicken (Combo)
+  D2123 - Chettinad Chicken (Special)
+
+Restaurant: R086 | Base dish: sprouts chaat ()
+  D2131 - Sprouts Chaat (Combo)
+  D2134 - Sprouts Chaat (Special)
+  D2147 - Sprouts Chaat (Regular)
+
+Restaurant: R086 | Base dish: millet khichdi ()
+  D2132 - Millet Khichdi (Combo)
+  D2140 - Millet Khichdi (Special)
+  D2143 - Millet Khichdi (Regular)
+
+Restaurant: R086 | Base dish: quinoa salad ()
+  D2133 - Quinoa Salad (Large)
+  D2139 - Quinoa Salad (Combo)
+  D2146 - Quinoa Salad (Regular)
+  D2149 - Quinoa Salad (Special)
+
+Restaurant: R086 | Base dish: grilled chicken bowl ()
+  D2135 - Grilled Chicken Bowl (Special)
+  D2136 - Grilled Chicken Bowl (Combo)
+  D2148 - Grilled Chicken Bowl (Large)
+
+Restaurant: R086 | Base dish: paneer tikka salad ()
+  D2138 - Paneer Tikka Salad (Regular)
+  D2141 - Paneer Tikka Salad (Combo)
+  D2142 - Paneer Tikka Salad (Large)
+
+Restaurant: R087 | Base dish: fruit custard ()
+  D2156 - Fruit Custard (Special)
+  D2157 - Fruit Custard (Large)
+
+Restaurant: R087 | Base dish: gulab jamun ()
+  D2158 - Gulab Jamun (Large)
+  D2159 - Gulab Jamun (Regular)
+  D2163 - Gulab Jamun (Special)
+
+Restaurant: R087 | Base dish: peanut chikki ()
+  D2160 - Peanut Chikki (Large)
+  D2161 - Peanut Chikki (Special)
+
+Restaurant: R087 | Base dish: chocolate brownie ()
+  D2162 - Chocolate Brownie (Combo)
+  D2170 - Chocolate Brownie (Large)
+
+Restaurant: R087 | Base dish: rasmalai ()
+  D2164 - Rasmalai (Special)
+  D2167 - Rasmalai (Large)
+
+Restaurant: R088 | Base dish: fish fry ()
+  D2180 - Fish Fry (Combo)
+  D2194 - Fish Fry (Regular)
+
+Restaurant: R088 | Base dish: veg thali (coastal) ()
+  D2181 - Veg Thali (Coastal) (Special)
+  D2184 - Veg Thali (Coastal) (Large)
+  D2189 - Veg Thali (Coastal) (Combo)
+  D2200 - Veg Thali (Coastal) (Regular)
+
+Restaurant: R088 | Base dish: crab masala ()
+  D2182 - Crab Masala (Large)
+  D2183 - Crab Masala (Regular)
+  D2190 - Crab Masala (Special)
+
+Restaurant: R088 | Base dish: prawn curry ()
+  D2186 - Prawn Curry (Large)
+  D2188 - Prawn Curry (Special)
+
+Restaurant: R089 | Base dish: butter chicken ()
+  D2211 - Butter Chicken (Combo)
+  D2217 - Butter Chicken (Special)
+  D2223 - Butter Chicken (Regular)
+
+Restaurant: R089 | Base dish: aloo paratha ()
+  D2212 - Aloo Paratha (Special)
+  D2216 - Aloo Paratha (Large)
+
+Restaurant: R089 | Base dish: kadai paneer ()
+  D2213 - Kadai Paneer (Regular)
+  D2221 - Kadai Paneer (Combo)
+
+Restaurant: R089 | Base dish: rogan josh ()
+  D2215 - Rogan Josh (Special)
+  D2222 - Rogan Josh (Regular)
+
+Restaurant: R089 | Base dish: paneer butter masala ()
+  D2218 - Paneer Butter Masala (Regular)
+  D2225 - Paneer Butter Masala (Large)
+
+Restaurant: R090 | Base dish: mysore masala dosa ()
+  D2233 - Mysore Masala Dosa (Special)
+  D2241 - Mysore Masala Dosa (Regular)
+
+Restaurant: R090 | Base dish: lemon rice ()
+  D2234 - Lemon Rice (Combo)
+  D2235 - Lemon Rice (Regular)
+  D2239 - Lemon Rice (Large)
+
+Restaurant: R090 | Base dish: chettinad chicken ()
+  D2236 - Chettinad Chicken (Special)
+  D2245 - Chettinad Chicken (Combo)
+
+Restaurant: R090 | Base dish: medu vada ()
+  D2238 - Medu Vada (Special)
+  D2250 - Medu Vada (Regular)
+
+Restaurant: R090 | Base dish: masala dosa ()
+  D2242 - Masala Dosa (Large)
+  D2248 - Masala Dosa (Combo)
+
+Restaurant: R091 | Base dish: veg manchurian ()
+  D2257 - Veg Manchurian (Regular)
+  D2265 - Veg Manchurian (Large)
+
+Restaurant: R091 | Base dish: veg hakka noodles ()
+  D2258 - Veg Hakka Noodles (Large)
+  D2259 - Veg Hakka Noodles (Combo)
+  D2271 - Veg Hakka Noodles (Regular)
+
+Restaurant: R091 | Base dish: kung pao chicken ()
+  D2261 - Kung Pao Chicken (Combo)
+  D2270 - Kung Pao Chicken (Large)
+
+Restaurant: R091 | Base dish: egg fried rice ()
+  D2262 - Egg Fried Rice (Large)
+  D2263 - Egg Fried Rice (Combo)
+  D2264 - Egg Fried Rice (Regular)
+
+Restaurant: R091 | Base dish: chilli paneer ()
+  D2269 - Chilli Paneer (Special)
+  D2274 - Chilli Paneer (Combo)
+
+Restaurant: R092 | Base dish: schezwan fried rice ()
+  D2282 - Schezwan Fried Rice (Large)
+  D2289 - Schezwan Fried Rice (Regular)
+  D2290 - Schezwan Fried Rice (Special)
+  D2296 - Schezwan Fried Rice (Combo)
+
+Restaurant: R092 | Base dish: egg fried rice ()
+  D2284 - Egg Fried Rice (Combo)
+  D2299 - Egg Fried Rice (Large)
+
+Restaurant: R092 | Base dish: kung pao chicken ()
+  D2285 - Kung Pao Chicken (Large)
+  D2288 - Kung Pao Chicken (Combo)
+  D2298 - Kung Pao Chicken (Regular)
+
+Restaurant: R092 | Base dish: veg manchurian ()
+  D2287 - Veg Manchurian (Regular)
+  D2291 - Veg Manchurian (Combo)
+  D2294 - Veg Manchurian (Large)
+
+Restaurant: R092 | Base dish: chilli paneer ()
+  D2295 - Chilli Paneer (Regular)
+  D2297 - Chilli Paneer (Special)
+
+Restaurant: R093 | Base dish: pani puri ()
+  D2307 - Pani Puri (Special)
+  D2319 - Pani Puri (Combo)
+
+Restaurant: R093 | Base dish: pav bhaji ()
+  D2308 - Pav Bhaji (Regular)
+  D2325 - Pav Bhaji (Combo)
+
+Restaurant: R093 | Base dish: dabeli ()
+  D2309 - Dabeli (Combo)
+  D2321 - Dabeli (Special)
+
+Restaurant: R093 | Base dish: bhel puri ()
+  D2312 - Bhel Puri (Regular)
+  D2320 - Bhel Puri (Large)
+  D2322 - Bhel Puri (Combo)
+
+Restaurant: R093 | Base dish: chicken kathi roll ()
+  D2313 - Chicken Kathi Roll (Regular)
+  D2314 - Chicken Kathi Roll (Combo)
+
+Restaurant: R093 | Base dish: vada pav ()
+  D2316 - Vada Pav (Special)
+  D2323 - Vada Pav (Combo)
+
+Restaurant: R094 | Base dish: paneer tikka salad ()
+  D2331 - Paneer Tikka Salad (Special)
+  D2334 - Paneer Tikka Salad (Large)
+  D2336 - Paneer Tikka Salad (Regular)
+
+Restaurant: R094 | Base dish: grilled chicken bowl ()
+  D2332 - Grilled Chicken Bowl (Combo)
+  D2350 - Grilled Chicken Bowl (Special)
+
+Restaurant: R094 | Base dish: quinoa salad ()
+  D2333 - Quinoa Salad (Combo)
+  D2342 - Quinoa Salad (Special)
+  D2343 - Quinoa Salad (Regular)
+
+Restaurant: R094 | Base dish: sprouts chaat ()
+  D2335 - Sprouts Chaat (Special)
+  D2344 - Sprouts Chaat (Combo)
+
+Restaurant: R094 | Base dish: millet khichdi ()
+  D2340 - Millet Khichdi (Large)
+  D2348 - Millet Khichdi (Combo)
+
+Restaurant: R095 | Base dish: fruit custard ()
+  D2356 - Fruit Custard (Regular)
+  D2359 - Fruit Custard (Combo)
+  D2372 - Fruit Custard (Special)
+
+Restaurant: R095 | Base dish: peanut chikki ()
+  D2357 - Peanut Chikki (Special)
+  D2363 - Peanut Chikki (Combo)
+  D2364 - Peanut Chikki (Regular)
+
+Restaurant: R095 | Base dish: chocolate brownie ()
+  D2358 - Chocolate Brownie (Regular)
+  D2361 - Chocolate Brownie (Large)
+  D2367 - Chocolate Brownie (Combo)
+
+Restaurant: R095 | Base dish: rasmalai ()
+  D2360 - Rasmalai (Combo)
+  D2366 - Rasmalai (Regular)
+
+Restaurant: R095 | Base dish: gulab jamun ()
+  D2369 - Gulab Jamun (Large)
+  D2370 - Gulab Jamun (Special)
+
+Restaurant: R096 | Base dish: prawn curry ()
+  D2380 - Prawn Curry (Regular)
+  D2385 - Prawn Curry (Special)
+  D2389 - Prawn Curry (Large)
+  D2396 - Prawn Curry (Combo)
+
+Restaurant: R096 | Base dish: veg thali (coastal) ()
+  D2381 - Veg Thali (Coastal) (Combo)
+  D2382 - Veg Thali (Coastal) (Large)
+  D2397 - Veg Thali (Coastal) (Regular)
+
+Restaurant: R096 | Base dish: fish fry ()
+  D2383 - Fish Fry (Large)
+  D2386 - Fish Fry (Regular)
+  D2387 - Fish Fry (Special)
+
+Restaurant: R096 | Base dish: crab masala ()
+  D2384 - Crab Masala (Combo)
+  D2392 - Crab Masala (Large)
+  D2393 - Crab Masala (Regular)
+
+Restaurant: R097 | Base dish: dal makhani ()
+  D2409 - Dal Makhani (Regular)
+  D2412 - Dal Makhani (Special)
+
+Restaurant: R097 | Base dish: aloo paratha ()
+  D2410 - Aloo Paratha (Combo)
+  D2417 - Aloo Paratha (Large)
+
+Restaurant: R097 | Base dish: butter chicken ()
+  D2411 - Butter Chicken (Combo)
+  D2422 - Butter Chicken (Special)
+  D2424 - Butter Chicken (Large)
+
+Restaurant: R097 | Base dish: jeera rice ()
+  D2415 - Jeera Rice (Special)
+  D2416 - Jeera Rice (Combo)
+
+Restaurant: R097 | Base dish: paneer butter masala ()
+  D2418 - Paneer Butter Masala (Combo)
+  D2423 - Paneer Butter Masala (Large)
+  D2425 - Paneer Butter Masala (Regular)
+
+Restaurant: R098 | Base dish: masala dosa ()
+  D2433 - Masala Dosa (Large)
+  D2443 - Masala Dosa (Special)
+
+Restaurant: R098 | Base dish: idli sambar ()
+  D2434 - Idli Sambar (Combo)
+  D2436 - Idli Sambar (Special)
+  D2449 - Idli Sambar (Large)
+
+Restaurant: R098 | Base dish: chettinad chicken ()
+  D2437 - Chettinad Chicken (Large)
+  D2442 - Chettinad Chicken (Special)
+
+Restaurant: R098 | Base dish: medu vada ()
+  D2438 - Medu Vada (Combo)
+  D2439 - Medu Vada (Special)
+  D2448 - Medu Vada (Regular)
+
+Restaurant: R099 | Base dish: prawn curry ()
+  D2455 - Prawn Curry (Large)
+  D2457 - Prawn Curry (Special)
+  D2467 - Prawn Curry (Regular)
+  D2471 - Prawn Curry (Combo)
+
+Restaurant: R099 | Base dish: crab masala ()
+  D2456 - Crab Masala (Combo)
+  D2463 - Crab Masala (Regular)
+
+Restaurant: R099 | Base dish: fish fry ()
+  D2458 - Fish Fry (Large)
+  D2459 - Fish Fry (Regular)
+
+Restaurant: R099 | Base dish: veg thali (coastal) ()
+  D2460 - Veg Thali (Coastal) (Special)
+  D2461 - Veg Thali (Coastal) (Combo)
+  D2470 - Veg Thali (Coastal) (Regular)
+
+Restaurant: R100 | Base dish: hyderabadi chicken biryani ()
+  D2481 - Hyderabadi Chicken Biryani (Special)
+  D2486 - Hyderabadi Chicken Biryani (Large)
+
+Restaurant: R100 | Base dish: mutton biryani ()
+  D2482 - Mutton Biryani (Special)
+  D2488 - Mutton Biryani (Regular)
+
+Restaurant: R100 | Base dish: veg dum biryani ()
+  D2483 - Veg Dum Biryani (Regular)
+  D2484 - Veg Dum Biryani (Large)
+  D2497 - Veg Dum Biryani (Combo)
+
+Restaurant: R100 | Base dish: paneer biryani ()
+  D2487 - Paneer Biryani (Regular)
+  D2491 - Paneer Biryani (Combo)
+  D2493 - Paneer Biryani (Special)
+  D2499 - Paneer Biryani (Large)
+
+Restaurant: R100 | Base dish: egg biryani ()
+  D2492 - Egg Biryani (Regular)
+  D2494 - Egg Biryani (Special)
+  D2495 - Egg Biryani (Combo)
+
+Restaurant: R101 | Base dish: pani puri ()
+  D2507 - Pani Puri (Combo)
+  D2508 - Pani Puri (Special)
+  D2520 - Pani Puri (Regular)
+
+Restaurant: R101 | Base dish: dabeli ()
+  D2509 - Dabeli (Large)
+  D2521 - Dabeli (Special)
+
+Restaurant: R101 | Base dish: vada pav ()
+  D2510 - Vada Pav (Special)
+  D2513 - Vada Pav (Regular)
+  D2525 - Vada Pav (Large)
+
+Restaurant: R101 | Base dish: chicken kathi roll ()
+  D2511 - Chicken Kathi Roll (Large)
+  D2515 - Chicken Kathi Roll (Regular)
+
+Restaurant: R101 | Base dish: bhel puri ()
+  D2512 - Bhel Puri (Large)
+  D2516 - Bhel Puri (Special)
+  D2524 - Bhel Puri (Regular)
+
+Restaurant: R101 | Base dish: pav bhaji ()
+  D2514 - Pav Bhaji (Special)
+  D2517 - Pav Bhaji (Large)
+
+Restaurant: R102 | Base dish: millet khichdi ()
+  D2531 - Millet Khichdi (Combo)
+  D2541 - Millet Khichdi (Special)
+  D2547 - Millet Khichdi (Regular)
+  D2550 - Millet Khichdi (Large)
+
+Restaurant: R102 | Base dish: sprouts chaat ()
+  D2532 - Sprouts Chaat (Regular)
+  D2544 - Sprouts Chaat (Large)
+  D2545 - Sprouts Chaat (Combo)
+
+Restaurant: R102 | Base dish: paneer tikka salad ()
+  D2533 - Paneer Tikka Salad (Special)
+  D2535 - Paneer Tikka Salad (Combo)
+  D2546 - Paneer Tikka Salad (Large)
+
+Restaurant: R102 | Base dish: quinoa salad ()
+  D2536 - Quinoa Salad (Combo)
+  D2537 - Quinoa Salad (Special)
+  D2540 - Quinoa Salad (Regular)
+
+Restaurant: R102 | Base dish: grilled chicken bowl ()
+  D2539 - Grilled Chicken Bowl (Combo)
+  D2542 - Grilled Chicken Bowl (Large)
+
+Restaurant: R103 | Base dish: rasmalai ()
+  D2556 - Rasmalai (Large)
+  D2560 - Rasmalai (Regular)
+  D2575 - Rasmalai (Combo)
+
+Restaurant: R103 | Base dish: peanut chikki ()
+  D2557 - Peanut Chikki (Combo)
+  D2562 - Peanut Chikki (Regular)
+
+Restaurant: R103 | Base dish: chocolate brownie ()
+  D2558 - Chocolate Brownie (Special)
+  D2559 - Chocolate Brownie (Combo)
+  D2568 - Chocolate Brownie (Regular)
+  D2571 - Chocolate Brownie (Large)
+
+Restaurant: R103 | Base dish: fruit custard ()
+  D2561 - Fruit Custard (Special)
+  D2564 - Fruit Custard (Regular)
+  D2569 - Fruit Custard (Combo)
+
+Restaurant: R103 | Base dish: gulab jamun ()
+  D2563 - Gulab Jamun (Combo)
+  D2574 - Gulab Jamun (Regular)
+
+Restaurant: R104 | Base dish: prawn curry ()
+  D2580 - Prawn Curry (Regular)
+  D2584 - Prawn Curry (Special)
+  D2591 - Prawn Curry (Large)
+  D2600 - Prawn Curry (Combo)
+
+Restaurant: R104 | Base dish: crab masala ()
+  D2581 - Crab Masala (Combo)
+  D2589 - Crab Masala (Special)
+  D2592 - Crab Masala (Regular)
+
+Restaurant: R104 | Base dish: fish fry ()
+  D2582 - Fish Fry (Combo)
+  D2583 - Fish Fry (Large)
+  D2588 - Fish Fry (Regular)
+  D2599 - Fish Fry (Special)
+
+Restaurant: R104 | Base dish: veg thali (coastal) ()
+  D2585 - Veg Thali (Coastal) (Special)
+  D2590 - Veg Thali (Coastal) (Regular)
+  D2595 - Veg Thali (Coastal) (Large)
+
+Restaurant: R105 | Base dish: chole bhature ()
+  D2609 - Chole Bhature (Combo)
+  D2614 - Chole Bhature (Large)
+
+Restaurant: R105 | Base dish: rogan josh ()
+  D2610 - Rogan Josh (Large)
+  D2611 - Rogan Josh (Special)
+
+Restaurant: R105 | Base dish: paneer butter masala ()
+  D2612 - Paneer Butter Masala (Regular)
+  D2613 - Paneer Butter Masala (Combo)
+
+Restaurant: R105 | Base dish: kadai paneer ()
+  D2615 - Kadai Paneer (Regular)
+  D2622 - Kadai Paneer (Combo)
+
+Restaurant: R105 | Base dish: butter chicken ()
+  D2616 - Butter Chicken (Combo)
+  D2625 - Butter Chicken (Large)
+
+Restaurant: R105 | Base dish: dal makhani ()
+  D2617 - Dal Makhani (Combo)
+  D2620 - Dal Makhani (Regular)
+
+Restaurant: R105 | Base dish: aloo paratha ()
+  D2618 - Aloo Paratha (Combo)
+  D2624 - Aloo Paratha (Special)
+
+Restaurant: R105 | Base dish: jeera rice ()
+  D2619 - Jeera Rice (Special)
+  D2623 - Jeera Rice (Large)
+
+Restaurant: R106 | Base dish: quinoa salad ()
+  D2631 - Quinoa Salad (Regular)
+  D2644 - Quinoa Salad (Special)
+
+Restaurant: R106 | Base dish: grilled chicken bowl ()
+  D2632 - Grilled Chicken Bowl (Combo)
+  D2634 - Grilled Chicken Bowl (Large)
+  D2636 - Grilled Chicken Bowl (Special)
+  D2646 - Grilled Chicken Bowl (Regular)
+
+Restaurant: R106 | Base dish: sprouts chaat ()
+  D2633 - Sprouts Chaat (Large)
+  D2638 - Sprouts Chaat (Regular)
+  D2650 - Sprouts Chaat (Combo)
+
+Restaurant: R106 | Base dish: millet khichdi ()
+  D2635 - Millet Khichdi (Combo)
+  D2639 - Millet Khichdi (Large)
+  D2640 - Millet Khichdi (Regular)
+
+Restaurant: R106 | Base dish: paneer tikka salad ()
+  D2637 - Paneer Tikka Salad (Large)
+  D2641 - Paneer Tikka Salad (Special)
+  D2643 - Paneer Tikka Salad (Regular)
+
+Restaurant: R107 | Base dish: egg fried rice ()
+  D2657 - Egg Fried Rice (Large)
+  D2662 - Egg Fried Rice (Combo)
+
+Restaurant: R107 | Base dish: chilli paneer ()
+  D2658 - Chilli Paneer (Special)
+  D2666 - Chilli Paneer (Regular)
+  D2675 - Chilli Paneer (Large)
+
+Restaurant: R107 | Base dish: kung pao chicken ()
+  D2659 - Kung Pao Chicken (Regular)
+  D2670 - Kung Pao Chicken (Special)
+
+Restaurant: R107 | Base dish: schezwan fried rice ()
+  D2660 - Schezwan Fried Rice (Special)
+  D2661 - Schezwan Fried Rice (Regular)
+  D2672 - Schezwan Fried Rice (Large)
+
+Restaurant: R107 | Base dish: veg manchurian ()
+  D2664 - Veg Manchurian (Special)
+  D2665 - Veg Manchurian (Regular)
+
+Restaurant: R107 | Base dish: veg hakka noodles ()
+  D2668 - Veg Hakka Noodles (Combo)
+  D2669 - Veg Hakka Noodles (Special)
+
+Restaurant: R108 | Base dish: hyderabadi chicken biryani ()
+  D2681 - Hyderabadi Chicken Biryani (Regular)
+  D2697 - Hyderabadi Chicken Biryani (Large)
+
+Restaurant: R108 | Base dish: mutton biryani ()
+  D2682 - Mutton Biryani (Large)
+  D2683 - Mutton Biryani (Regular)
+
+Restaurant: R108 | Base dish: paneer biryani ()
+  D2684 - Paneer Biryani (Combo)
+  D2689 - Paneer Biryani (Regular)
+  D2696 - Paneer Biryani (Large)
+
+Restaurant: R108 | Base dish: veg dum biryani ()
+  D2685 - Veg Dum Biryani (Large)
+  D2686 - Veg Dum Biryani (Combo)
+  D2699 - Veg Dum Biryani (Regular)
+
+Restaurant: R108 | Base dish: egg biryani ()
+  D2687 - Egg Biryani (Regular)
+  D2693 - Egg Biryani (Special)
+
+Restaurant: R109 | Base dish: pani puri ()
+  D2707 - Pani Puri (Regular)
+  D2719 - Pani Puri (Combo)
+  D2720 - Pani Puri (Large)
+  D2721 - Pani Puri (Special)
+
+Restaurant: R109 | Base dish: dabeli ()
+  D2708 - Dabeli (Regular)
+  D2711 - Dabeli (Combo)
+  D2718 - Dabeli (Large)
+
+Restaurant: R109 | Base dish: pav bhaji ()
+  D2710 - Pav Bhaji (Special)
+  D2714 - Pav Bhaji (Large)
+  D2724 - Pav Bhaji (Regular)
+
+Restaurant: R109 | Base dish: vada pav ()
+  D2712 - Vada Pav (Large)
+  D2713 - Vada Pav (Combo)
+
+Restaurant: R109 | Base dish: bhel puri ()
+  D2715 - Bhel Puri (Combo)
+  D2723 - Bhel Puri (Large)
+
+Restaurant: R110 | Base dish: millet khichdi ()
+  D2731 - Millet Khichdi (Combo)
+  D2740 - Millet Khichdi (Special)
+  D2745 - Millet Khichdi (Large)
+
+Restaurant: R110 | Base dish: quinoa salad ()
+  D2732 - Quinoa Salad (Combo)
+  D2734 - Quinoa Salad (Regular)
+  D2736 - Quinoa Salad (Special)
+
+Restaurant: R110 | Base dish: sprouts chaat ()
+  D2733 - Sprouts Chaat (Combo)
+  D2742 - Sprouts Chaat (Regular)
+
+Restaurant: R110 | Base dish: paneer tikka salad ()
+  D2735 - Paneer Tikka Salad (Regular)
+  D2739 - Paneer Tikka Salad (Combo)
+  D2746 - Paneer Tikka Salad (Special)
+
+Restaurant: R110 | Base dish: grilled chicken bowl ()
+  D2737 - Grilled Chicken Bowl (Combo)
+  D2741 - Grilled Chicken Bowl (Special)
+  D2743 - Grilled Chicken Bowl (Regular)
+
+Restaurant: R111 | Base dish: fruit custard ()
+  D2756 - Fruit Custard (Special)
+  D2759 - Fruit Custard (Large)
+
+Restaurant: R111 | Base dish: rasmalai ()
+  D2757 - Rasmalai (Combo)
+  D2761 - Rasmalai (Large)
+  D2772 - Rasmalai (Regular)
+
+Restaurant: R111 | Base dish: gulab jamun ()
+  D2760 - Gulab Jamun (Large)
+  D2762 - Gulab Jamun (Special)
+  D2773 - Gulab Jamun (Combo)
+
+Restaurant: R111 | Base dish: peanut chikki ()
+  D2763 - Peanut Chikki (Large)
+  D2767 - Peanut Chikki (Combo)
+  D2769 - Peanut Chikki (Regular)
+
+Restaurant: R112 | Base dish: veg thali (coastal) ()
+  D2780 - Veg Thali (Coastal) (Combo)
+  D2786 - Veg Thali (Coastal) (Large)
+  D2795 - Veg Thali (Coastal) (Special)
+
+Restaurant: R112 | Base dish: prawn curry ()
+  D2781 - Prawn Curry (Large)
+  D2787 - Prawn Curry (Special)
+  D2789 - Prawn Curry (Regular)
+  D2793 - Prawn Curry (Combo)
+
+Restaurant: R112 | Base dish: fish fry ()
+  D2782 - Fish Fry (Combo)
+  D2784 - Fish Fry (Large)
+  D2791 - Fish Fry (Regular)
+
+Restaurant: R112 | Base dish: crab masala ()
+  D2783 - Crab Masala (Combo)
+  D2785 - Crab Masala (Large)
+  D2799 - Crab Masala (Regular)
+
+Restaurant: R113 | Base dish: butter chicken ()
+  D2809 - Butter Chicken (Combo)
+  D2817 - Butter Chicken (Special)
+  D2818 - Butter Chicken (Large)
+
+Restaurant: R113 | Base dish: aloo paratha ()
+  D2810 - Aloo Paratha (Special)
+  D2813 - Aloo Paratha (Large)
+
+Restaurant: R113 | Base dish: kadai paneer ()
+  D2811 - Kadai Paneer (Combo)
+  D2812 - Kadai Paneer (Special)
+
+Restaurant: R113 | Base dish: chole bhature ()
+  D2816 - Chole Bhature (Combo)
+  D2824 - Chole Bhature (Large)
+
+Restaurant: R113 | Base dish: jeera rice ()
+  D2819 - Jeera Rice (Large)
+  D2821 - Jeera Rice (Combo)
+  D2823 - Jeera Rice (Special)
+
+Restaurant: R114 | Base dish: mysore masala dosa ()
+  D2833 - Mysore Masala Dosa (Regular)
+  D2843 - Mysore Masala Dosa (Large)
+
+Restaurant: R114 | Base dish: medu vada ()
+  D2834 - Medu Vada (Combo)
+  D2837 - Medu Vada (Special)
+  D2847 - Medu Vada (Regular)
+
+Restaurant: R114 | Base dish: chettinad chicken ()
+  D2835 - Chettinad Chicken (Combo)
+  D2848 - Chettinad Chicken (Large)
+  D2850 - Chettinad Chicken (Special)
+
+Restaurant: R114 | Base dish: lemon rice ()
+  D2839 - Lemon Rice (Combo)
+  D2844 - Lemon Rice (Large)
+
+Restaurant: R115 | Base dish: schezwan fried rice ()
+  D2857 - Schezwan Fried Rice (Regular)
+  D2861 - Schezwan Fried Rice (Large)
+
+Restaurant: R115 | Base dish: veg hakka noodles ()
+  D2859 - Veg Hakka Noodles (Special)
+  D2860 - Veg Hakka Noodles (Regular)
+  D2874 - Veg Hakka Noodles (Combo)
+
+Restaurant: R115 | Base dish: kung pao chicken ()
+  D2863 - Kung Pao Chicken (Combo)
+  D2870 - Kung Pao Chicken (Large)
+
+Restaurant: R115 | Base dish: chilli paneer ()
+  D2867 - Chilli Paneer (Large)
+  D2871 - Chilli Paneer (Regular)
+  D2872 - Chilli Paneer (Combo)
+  D2873 - Chilli Paneer (Special)
+
+Restaurant: R115 | Base dish: veg manchurian ()
+  D2868 - Veg Manchurian (Special)
+  D2869 - Veg Manchurian (Regular)
+  D2875 - Veg Manchurian (Large)
+
+Restaurant: R116 | Base dish: veg dum biryani ()
+  D2881 - Veg Dum Biryani (Regular)
+  D2884 - Veg Dum Biryani (Combo)
+
+Restaurant: R116 | Base dish: mutton biryani ()
+  D2882 - Mutton Biryani (Special)
+  D2892 - Mutton Biryani (Regular)
+  D2893 - Mutton Biryani (Combo)
+  D2896 - Mutton Biryani (Large)
+
+Restaurant: R116 | Base dish: egg biryani ()
+  D2883 - Egg Biryani (Large)
+  D2885 - Egg Biryani (Regular)
+  D2898 - Egg Biryani (Special)
+
+Restaurant: R116 | Base dish: paneer biryani ()
+  D2887 - Paneer Biryani (Combo)
+  D2889 - Paneer Biryani (Large)
+  D2890 - Paneer Biryani (Special)
+
+Restaurant: R116 | Base dish: hyderabadi chicken biryani ()
+  D2888 - Hyderabadi Chicken Biryani (Combo)
+  D2895 - Hyderabadi Chicken Biryani (Special)
+  D2899 - Hyderabadi Chicken Biryani (Regular)
+
+Restaurant: R117 | Base dish: bhel puri ()
+  D2907 - Bhel Puri (Combo)
+  D2914 - Bhel Puri (Special)
+  D2915 - Bhel Puri (Large)
+
+Restaurant: R117 | Base dish: chicken kathi roll ()
+  D2908 - Chicken Kathi Roll (Combo)
+  D2909 - Chicken Kathi Roll (Regular)
+  D2918 - Chicken Kathi Roll (Special)
+
+Restaurant: R117 | Base dish: vada pav ()
+  D2911 - Vada Pav (Combo)
+  D2916 - Vada Pav (Regular)
+
+Restaurant: R117 | Base dish: dabeli ()
+  D2912 - Dabeli (Large)
+  D2920 - Dabeli (Combo)
+
+Restaurant: R117 | Base dish: pani puri ()
+  D2913 - Pani Puri (Regular)
+  D2917 - Pani Puri (Combo)
+  D2925 - Pani Puri (Special)
+
+Restaurant: R118 | Base dish: grilled chicken bowl ()
+  D2931 - Grilled Chicken Bowl (Regular)
+  D2943 - Grilled Chicken Bowl (Large)
+  D2945 - Grilled Chicken Bowl (Special)
+
+Restaurant: R118 | Base dish: quinoa salad ()
+  D2932 - Quinoa Salad (Special)
+  D2937 - Quinoa Salad (Regular)
+  D2940 - Quinoa Salad (Large)
+
+Restaurant: R118 | Base dish: paneer tikka salad ()
+  D2933 - Paneer Tikka Salad (Special)
+  D2947 - Paneer Tikka Salad (Large)
+  D2949 - Paneer Tikka Salad (Regular)
+
+Restaurant: R118 | Base dish: sprouts chaat ()
+  D2934 - Sprouts Chaat (Combo)
+  D2938 - Sprouts Chaat (Special)
+  D2946 - Sprouts Chaat (Regular)
+
+Restaurant: R118 | Base dish: millet khichdi ()
+  D2935 - Millet Khichdi (Regular)
+  D2950 - Millet Khichdi (Combo)
+
+Restaurant: R119 | Base dish: chocolate brownie ()
+  D2956 - Chocolate Brownie (Special)
+  D2971 - Chocolate Brownie (Regular)
+
+Restaurant: R119 | Base dish: peanut chikki ()
+  D2957 - Peanut Chikki (Large)
+  D2960 - Peanut Chikki (Regular)
+  D2965 - Peanut Chikki (Special)
+  D2970 - Peanut Chikki (Combo)
+
+Restaurant: R119 | Base dish: rasmalai ()
+  D2958 - Rasmalai (Large)
+  D2961 - Rasmalai (Special)
+
+Restaurant: R119 | Base dish: fruit custard ()
+  D2959 - Fruit Custard (Special)
+  D2962 - Fruit Custard (Combo)
+
+Restaurant: R119 | Base dish: gulab jamun ()
+  D2963 - Gulab Jamun (Regular)
+  D2964 - Gulab Jamun (Combo)
+
+Restaurant: R120 | Base dish: veg manchurian ()
+  D2982 - Veg Manchurian (Special)
+  D2983 - Veg Manchurian (Large)
+
+Restaurant: R120 | Base dish: schezwan fried rice ()
+  D2984 - Schezwan Fried Rice (Large)
+  D2989 - Schezwan Fried Rice (Combo)
+  D2998 - Schezwan Fried Rice (Regular)
+  D2999 - Schezwan Fried Rice (Special)
+
+Restaurant: R120 | Base dish: egg fried rice ()
+  D2986 - Egg Fried Rice (Regular)
+  D2990 - Egg Fried Rice (Combo)
+
+Restaurant: R120 | Base dish: kung pao chicken ()
+  D2991 - Kung Pao Chicken (Large)
+  D2996 - Kung Pao Chicken (Special)
+  D2997 - Kung Pao Chicken (Regular)
+
+NO DATABASE CHANGES.

@@ -1,0 +1,100 @@
+Mysore Masala Dosa
+Chettinad Chicken
+Rava Upma
+Rava Upma
+Idli Sambar
+Medu Vada
+Medu Vada
+Masala Dosa (Regular)
+Rava Upma (Regular)
+Lemon Rice (Regular)
+Idli Sambar (Combo)
+Mysore Masala Dosa (Special)
+Idli Sambar (Regular)
+Chettinad Chicken (Special)
+Lemon Rice (Special)
+Chettinad Chicken (Special)
+Medu Vada (Regular)
+Masala Dosa (Combo)
+Masala Dosa (Special)
+Masala Dosa (Combo)
+Medu Vada (Large)
+Idli Sambar (Regular)
+Lemon Rice (Combo)
+Lemon Rice (Special)
+Mysore Masala Dosa (Large)
+Chettinad Chicken
+Medu Vada
+Chettinad Chicken
+Medu Vada
+Idli Sambar
+Lemon Rice
+Mysore Masala Dosa
+Rava Upma (Large)
+Rava Upma (Combo)
+Masala Dosa (Special)
+Idli Sambar (Special)
+Mysore Masala Dosa (Special)
+Masala Dosa (Regular)
+Rava Upma (Large)
+Masala Dosa (Combo)
+Chettinad Chicken (Large)
+Lemon Rice (Large)
+Idli Sambar (Large)
+Medu Vada (Large)
+Idli Sambar (Large)
+Chettinad Chicken (Large)
+Masala Dosa (Regular)
+Mysore Masala Dosa (Regular)
+Mysore Masala Dosa (Special)
+Medu Vada (Combo)
+Veg Manchurian
+Kung Pao Chicken
+Chilli Paneer
+Chilli Paneer
+Schezwan Fried Rice
+Egg Fried Rice
+Veg Hakka Noodles (Combo)
+Veg Hakka Noodles (Large)
+Egg Fried Rice (Special)
+Veg Manchurian (Regular)
+Kung Pao Chicken (Combo)
+Schezwan Fried Rice (Regular)
+Schezwan Fried Rice (Combo)
+Kung Pao Chicken (Large)
+Egg Fried Rice (Large)
+Egg Fried Rice (Combo)
+Veg Manchurian (Special)
+Chilli Paneer (Combo)
+Kung Pao Chicken (Special)
+Veg Manchurian (Special)
+Veg Hakka Noodles (Combo)
+Chilli Paneer (Regular)
+Schezwan Fried Rice (Combo)
+Veg Hakka Noodles (Large)
+Veg Manchurian (Combo)
+Paneer Biryani
+Egg Biryani
+Egg Biryani
+Paneer Biryani
+Veg Dum Biryani
+Egg Biryani (Regular)
+Mutton Biryani (Large)
+Hyderabadi Chicken Biryani (Combo)
+Veg Dum Biryani (Special)
+Veg Dum Biryani (Large)
+Mutton Biryani (Combo)
+Paneer Biryani (Special)
+Paneer Biryani (Combo)
+Hyderabadi Chicken Biryani (Large)
+Mutton Biryani (Large)
+Hyderabadi Chicken Biryani (Combo)
+Hyderabadi Chicken Biryani (Large)
+Veg Dum Biryani (Regular)
+Mutton Biryani (Special)
+Egg Biryani (Special)
+Paneer Biryani (Large)
+Egg Biryani (Special)
+Egg Biryani (Combo)
+Paneer Biryani (Special)
+Veg Dum Biryani (Regular)

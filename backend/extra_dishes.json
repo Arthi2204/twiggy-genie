@@ -1,0 +1,38 @@
+[
+  {
+    "id": "NEW001",
+    "restaurant_id": "R001",
+    "name": "Cheesy Chicken Fries",
+    "veg_type": "nonveg",
+    "jain_friendly": false,
+    "spice_level": 3,
+    "allergens": ["dairy"],
+    "price": 249,
+    "prep_minutes": 15,
+    "rating": 4.5
+  },
+  {
+    "id": "NEW002",
+    "restaurant_id": "R001",
+    "name": "Dragon Chicken",
+    "veg_type": "nonveg",
+    "jain_friendly": false,
+    "spice_level": 4,
+    "allergens": ["soy"],
+    "price": 279,
+    "prep_minutes": 18,
+    "rating": 4.6
+  },
+  {
+    "id": "NEW003",
+    "restaurant_id": "R001",
+    "name": "Crispy Chilli Potato",
+    "veg_type": "veg",
+    "jain_friendly": false,
+    "spice_level": 3,
+    "allergens": ["soy"],
+    "price": 199,
+    "prep_minutes": 15,
+    "rating": 4.4
+  }
+]

@@ -1,0 +1,114 @@
+
+DISH: Mysore Masala Dosa
+TITLE: Mysore Masala Dosa
+URL: https://live.staticflickr.com/3632/3291396228_9257d6152a_b.jpg
+LICENSE: by-nc-nd
+CREATOR: su-lin
+
+TITLE: onion rava mysore masala dosa innards
+URL: https://live.staticflickr.com/3246/2939526231_6cfe92de9f.jpg
+LICENSE: by-nc-nd
+CREATOR: Pabo76
+
+TITLE: onion rava mysore masala dosa
+URL: https://live.staticflickr.com/3023/2939526103_d160e61513.jpg
+LICENSE: by-nc-nd
+CREATOR: Pabo76
+
+TITLE: Mysore Masala Dosa
+URL: https://upload.wikimedia.org/wikipedia/commons/e/e5/Mysore_Masala_Dosa.jpg
+LICENSE: by-sa
+CREATOR: Arjunm101
+
+TITLE: rava Mysore masala dosa
+URL: https://live.staticflickr.com/7416/11783041614_22c3d2aac3_b.jpg
+LICENSE: by-sa
+CREATOR: arvindgrover
+
+
+DISH: Chettinad Chicken
+TITLE: Chettinad Chicken Masala - Chennai, India
+URL: https://live.staticflickr.com/4014/4478709454_c0ab7d320e_b.jpg
+LICENSE: by-nc-sa
+CREATOR: The Way of Slow Travel
+
+TITLE: Chettinad & Chicken Korma, Aroma Circuit, Norfolk, Photo by CRudin
+URL: https://live.staticflickr.com/65535/48862987272_2b77f7b0c2_b.jpg
+LICENSE: by-nc
+CREATOR: ali eminov
+
+TITLE: Chettinad Chicken Fry-Home-AndhraPradesh-005
+URL: https://upload.wikimedia.org/wikipedia/commons/d/db/Chettinad_Chicken_Fry-Home-AndhraPradesh-005.jpg
+LICENSE: by-sa
+CREATOR: M N Swarna
+
+TITLE: Close up of the Chettinad Chicken Masala
+URL: https://live.staticflickr.com/3333/3413059733_7336fb29f2.jpg
+LICENSE: by-nc-nd
+CREATOR: Your Hauness
+
+TITLE: Leftover Indian fried chicken and Chettinad chicken curry with bagara rice from Spice Coconut
+URL: https://live.staticflickr.com/65535/52558137837_16140bfae9_b.jpg
+LICENSE: by-nc
+CREATOR: avlxyz
+
+
+DISH: Ven Pongal
+TITLE: Ven pongal with sambar and chutney
+URL: https://upload.wikimedia.org/wikipedia/commons/2/21/Ven_pongal_with_sambar_and_chutney.jpg
+LICENSE: by-sa
+CREATOR: Shafana jasmine
+
+TITLE: Ven pongal
+URL: https://upload.wikimedia.org/wikipedia/commons/2/2f/Ven_pongal.jpg
+LICENSE: by-sa
+CREATOR: Raksanand
+
+TITLE: Ven Pongal & sakkarai pongal with vada & bonda
+URL: https://upload.wikimedia.org/wikipedia/commons/e/e8/Ven_Pongal_%26_sakkarai_pongal_with_vada_%26_bonda.jpg
+LICENSE: by-sa
+CREATOR: Raamsanjay
+
+TITLE: Ven Pongal with cashew
+URL: https://upload.wikimedia.org/wikipedia/commons/1/17/Ven_Pongal_with_cashew.jpg
+LICENSE: by-sa
+CREATOR: Sudhan Ram
+
+TITLE: File:Pongal with sambar.jpg
+URL: https://upload.wikimedia.org/wikipedia/commons/e/e2/Pongal_with_sambar.jpg
+LICENSE: by-sa
+CREATOR: Priyaradhakrishnan
+
+
+DISH: Kanchipuram Idli
+TITLE: Kanchipuram Idli
+URL: https://live.staticflickr.com/3839/14962203127_df17c23402_b.jpg
+LICENSE: by-nc-sa
+CREATOR: prasannahede
+
+
+DISH: Idli Sambar
+TITLE: Idly sambar vada
+URL: https://upload.wikimedia.org/wikipedia/commons/a/a8/Idly_sambar_vada.JPG
+LICENSE: by-sa
+CREATOR: Photographed & marked by Pratheepps
+
+TITLE: Idli sambar
+URL: https://live.staticflickr.com/23/33517820_caa3a92909_b.jpg
+LICENSE: by-nc-nd
+CREATOR: In Praise of Sardines
+
+TITLE: Idli Sambar Vada
+URL: https://live.staticflickr.com/8132/8748153844_b76175a5a4_b.jpg
+LICENSE: by-sa
+CREATOR: Aleksandr Zykov
+
+TITLE: idli sambar
+URL: https://live.staticflickr.com/140/382956097_c4e165115e_b.jpg
+LICENSE: by-nc-sa
+CREATOR: karunakarg
+
+TITLE: Idli Sambar
+URL: https://live.staticflickr.com/2323/4506893244_4b6e1b7a30_b.jpg
+LICENSE: by-nc-nd
+CREATOR: Chintan Buch
