@@ -1,5 +1,7 @@
 # 🍔 Twiggy Genie – AI Food Ordering Assistant
 
+🔗 **Live Demo:** https://twiggy-genie-frontend-nr9p.onrender.com
+
 Twiggy Genie is an AI-powered food ordering assistant that helps users discover restaurants, explore menus, manage their carts, and place and track food orders.
 
 ## 🚀 Features
@@ -81,6 +83,14 @@ python -m http.server 5501 --directory backend/frontend
 ```
 
 Frontend: http://127.0.0.1:5501/index.html
+
+## 🤖 MCP Server
+
+`backend/mcp_server.py` provides tools to search restaurants, view menus, manage the cart, and preview, place, track and cancel orders.
+
+## ⚠️ Current Limitations
+
+Some menu items and offers are frontend demo data. Orders for these are stored only in the browser.
 
 ## 🎯 Project Goal
 
