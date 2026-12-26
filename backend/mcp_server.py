@@ -232,7 +232,49 @@ def track_order(token: str, confirmation_id: str) -> dict:
     finally:
         connection.close()
 
+ # PREVIEW ORDER
+@mcp.tool()
+def preview_order(token: str) -> dict:
+    """Create a pending order from the cart. Show the total to the user and ask before placing."""
+    import uuid
 
+    connection = get_connection()
+    try:
+        row = connection.execute(
+            """
+            SELECT SUM(d.price * c.quantity) AS total
+            FROM cart_items c
+            JOIN dishes d ON d.id = c.dish_id
+            WHERE c.token = ?
+            """,
+            (token,)
+        ).fetchone()
+
+        if row["total"] is None:
+            return {"success": False, "error": "Cart is empty"}
+
+        confirmation_id = str(uuid.uuid4())
+        connection.execute(
+            """
+            INSERT INTO order_confirmations
+                (confirmation_id, token, total_price, status)
+            VALUES (?, ?, ?, 'pending')
+            """,
+            (confirmation_id, token, row["total"])
+        )
+        connection.commit()
+
+        return {
+            "success": True,
+            "confirmation_id": confirmation_id,
+            "total_price": row["total"],
+            "status": "pending"
+        }
+    except Exception as error:
+        connection.rollback()
+        return {"success": False, "error": str(error)}
+    finally:
+        connection.close()
 # 6. PLACE ORDER
 @mcp.tool()
 def place_order(token: str, confirmation_id: str) -> dict:
