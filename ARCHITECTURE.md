@@ -32,6 +32,9 @@ The project follows a frontend-backend architecture.
 ### MCP Server
 - Provides tools for AI assistant integration with food ordering functionality.
 
+- <img width="824" height="964" alt="image" src="https://github.com/user-attachments/assets/08278f3e-cdc7-4b1c-bfe4-a1118a10792b" />
+
+
 ## 4. Main Features
 
 1. Restaurant Search
